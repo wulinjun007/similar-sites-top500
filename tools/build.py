@@ -438,7 +438,9 @@ def write_readme(alive, dead, dropped):
                  "每一条都实际访问核验过，附入选理由、评级和核验记录。\n")
     lines.append("## 在线浏览\n")
     lines.append("这份名单已做成可筛选的网站：<https://wulinjun007.github.io/similar-sites-top500/>。"
-                 "每个站点一张卡片，取该站首页的截图与自述作为入口，支持按品类、评级、语种、类型筛选和搜索。\n")
+                 "每个站点一张卡片，取该站首页的截图与自述作为入口，支持按品类、评级、语种、类型筛选和搜索；"
+                 "深色画廊版式，首屏是 6 张 S 级标杆拼图，卡片可打开快速预览逐站浏览。"
+                 "设计取舍与参考出处见 [`DESIGN.md`](DESIGN.md)。\n")
     shots_path = ROOT / "_state" / "shots.json"
     if shots_path.exists():
         shots = json.loads(shots_path.read_text(encoding="utf-8"))
@@ -454,9 +456,10 @@ def write_readme(alive, dead, dropped):
     lines.append("`shoot.cjs` 可反复运行，只补拍没有成功记录的站点；`flag.py` 列出空白页和没人机验证放行的截图，"
                  "这些站点在网站上显示为占位卡。\n")
     lines.append("| 文件 | 内容 |\n|---|---|\n"
-                 "| `index.html` | 网站页面：500 张卡片静态渲染，筛选在浏览器端完成 |\n"
-                 "| `assets/` | 网站样式与脚本 |\n"
+                 "| `index.html` | 网站页面：500 张卡片静态渲染，筛选与快速预览在浏览器端完成 |\n"
+                 "| `assets/` | 网站样式、脚本与图标 |\n"
                  "| `thumbs/` | 各站首页缩略图（800×500 与 400×250 两档 WebP） |\n"
+                 "| `DESIGN.md` | 设计说明：版式方向、设计令牌、动效规则与参考项目 |\n"
                  "| `README.md` | 本文件：方法说明与完整目录 |\n"
                  "| `sites.csv` | 结构化数据（含 HTTP 状态、页面标题、最终地址、核验日期），可用 Excel 或脚本筛选 |\n"
                  "| `sites.json` | 同样的数据，JSON 格式 |\n"
