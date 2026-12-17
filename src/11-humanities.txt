@@ -1,0 +1,23 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 人文、思想与写作
+S|en|个人|humanities|Astral Codex Ten (Scott Alexander)|https://www.astralcodexten.com/|思想、医学、社会|当代最会写长文的博学写作者|
+S|en|个人|humanities|The Marginalian (Maria Popova)|https://www.themarginalian.org/|阅读、艺术、思想|持续近二十年的文化随笔与书摘|
+S|en|社区|humanities|LessWrong|https://www.lesswrong.com/|理性、AI、认识论|理性主义社区的核心讨论区|
+S|en|个人|humanities|Marginal Revolution|https://marginalrevolution.com/|经济学、思想|两位经济学家每天更新的链接与评论|
+S|en|个人|humanities|Noahpinion (Noah Smith)|https://www.noahpinion.blog/|经济、科技、日本|经济学家的经济与科技长文|
+A|en|个人|humanities|Ribbonfarm|https://ribbonfarm.com/|思想、文化、技术|Venkatesh Rao 关于文明与软件的随笔|已停更
+A|en|个人|humanities|Melting Asphalt|https://meltingasphalt.com/|社会、技术、演化|Kevin Simler 关于社会与心智的长文|已停更
+A|en|个人|humanities|Slate Star Codex（存档）|https://slatestarcodex.com/|思想、医学、社会|Astral Codex Ten 的前身，存档仍值得通读|已停更
+A|en|个人|humanities|The Unit of Caring|https://theunitofcaring.tumblr.com/|伦理、理性|Ozy Brennan 关于伦理与理性主义的写作|
+A|en|个人|humanities|Slow Boring (Matt Yglesias)|https://www.slowboring.com/|政治、政策|慢思考的政策分析通讯|
+A|en|个人|humanities|Grasping Reality (Brad DeLong)|https://braddelong.substack.com/|经济史、经济学|经济学家的经济史与政策长文|
+A|en|个人|humanities|Grumpy Economist (John Cochrane)|https://johnhcochrane.blogspot.com/|经济学、金融|芝加哥经济学家的政策评论|
+A|en|个人|humanities|Paul Krugman|https://paulkrugman.substack.com/|经济学、政策|诺贝尔经济学奖得主的专栏|
+A|en|个人|humanities|Tim Harford|https://timharford.com/|经济学、写作|《卧底经济学家》作者的文章|
+A|en|小团队|humanities|Edge.org|https://www.edge.org/|思想、科学、对话|各领域思想家的年度提问与对话|
+A|en|小团队|humanities|Long Now|https://longnow.org/ideas/|长期主义、文明|长线思考基金会的文章与讲座|
+A|en|小团队|humanities|Collaborative Fund Blog|https://collabfund.com/blog/|金钱、心理、决策|Morgan Housel 关于金钱与行为的短文|
+B|en|个人|humanities|Greg Mankiw|https://gregmankiw.blogspot.com/|经济学|经济学家的随机观察|低频更新
+B|en|个人|humanities|Mainly Macro|https://mainlymacro.blogspot.com/|宏观经济学|英国经济学家的宏观评论|
+B|en|小团队|humanities|Worthwhile Canadian Initiative|https://worthwhile.typepad.com/|经济学|加拿大经济学家的群博|
+B|en|小团队|humanities|Freakonomics|https://freakonomics.com/|经济学、播客|《魔鬼经济学》的博客与播客|

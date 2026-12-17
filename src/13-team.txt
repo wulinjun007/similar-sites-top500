@@ -1,0 +1,55 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 顶级团队工程博客
+S|en|公司团队|team|Stripe Blog|https://stripe.com/blog|支付、工程、设计|工程与写作都一流的团队博客|
+S|en|公司团队|team|Cloudflare Blog|https://blog.cloudflare.com/|网络、边缘、安全|把底层网络讲明白的高产团队博客|
+S|en|公司团队|team|Netflix Tech Blog|https://netflixtechblog.com/|流媒体、分布式系统|流媒体巨头的技术实践|
+S|en|公司团队|team|Anthropic Engineering|https://www.anthropic.com/engineering|LLM、Agent、安全|Claude 团队的工程实践文章|
+S|en|公司团队|team|OpenAI Cookbook|https://developers.openai.com/cookbook|LLM 应用、示例代码|官方可运行的 LLM 应用示例库|
+S|en|公司团队|team|Meta Engineering|https://engineering.fb.com/|规模、基础设施|超大规模工程的实践|
+S|en|公司团队|team|Shopify Engineering|https://shopify.engineering/|Ruby、规模|Rails 规模化的工程实践|
+S|en|公司团队|team|Google Research Blog|https://research.google/blog/|AI 研究|Google 研究的官方博客|
+S|en|公司团队|team|Google DeepMind Blog|https://deepmind.google/blog/|AI 研究|DeepMind 的研究与模型发布|
+A|en|公司团队|team|Uber Engineering|https://www.uber.com/us/en/blog/engineering/|地图、调度、ML|Uber 工程技术博客|
+A|en|公司团队|team|Discord Blog|https://discord.com/blog|实时、基础设施|Discord 的技术博客|
+A|en|公司团队|team|Dropbox Tech|https://dropbox.tech/|存储、同步|Dropbox 的技术博客|
+A|en|公司团队|team|Slack Engineering|https://slack.engineering/|协作、基础设施|Slack 的工程博客|
+A|en|公司团队|team|Figma Blog|https://www.figma.com/blog/|设计、工程、产品|设计与工程结合的团队博客|
+A|en|公司团队|team|Vercel Blog|https://vercel.com/blog|前端、Next.js|前端部署平台的工程与设计文章|
+A|en|公司团队|team|GitHub Blog|https://blog.github.com/|开发工具、Copilot|GitHub 的工程与产品博客|
+A|en|公司团队|team|Cognition Blog|https://cognition.com/blog|AI、Agent|Devin 团队的开发日志|
+A|en|公司团队|team|Cursor Blog|https://cursor.com/blog|AI 编程|Cursor 团队的产品与工程文章|
+A|en|公司团队|team|ClickHouse Blog|https://clickhouse.com/blog|OLAP、数据库|分析型数据库的硬核博客|
+A|en|公司团队|team|DuckDB Blog|https://duckdb.org/news/|OLAP、数据库|DuckDB 的发布说明与技术文章|
+A|en|公司团队|team|Neon Blog|https://neon.com/blog|PostgreSQL、Serverless|把 Postgres 内核讲清楚的团队博客|
+A|en|公司团队|team|Supabase Blog|https://supabase.com/blog|PostgreSQL、开源|Supabase 的工程与发布文章|
+A|en|公司团队|team|Fly.io Blog|https://fly.io/blog|基础设施、系统|小型云厂商的技术深度长文|
+A|en|公司团队|team|Confluent Blog|https://www.confluent.io/blog/|Kafka、流处理|Kafka 原厂的工程博客|
+A|en|公司团队|team|PlanetScale Blog|https://planetscale.com/blog|MySQL、数据库|数据库即服务的工程实践|
+A|en|公司团队|team|PingCAP Blog|https://www.pingcap.com/blog/|TiDB、分布式数据库|TiDB 团队的技术博客|
+A|en|公司团队|team|Apple Machine Learning Research|https://machinelearning.apple.com/|机器学习、设备端 AI|Apple 的 ML 研究发布|
+A|en|公司团队|team|Qwen Blog|https://qwenlm.github.io/blog/|开源 LLM|通义千问团队的模型发布与技术文章|
+A|en|公司团队|team|Hugging Face Blog|https://huggingface.co/blog|开源 ML、LLM|模型与数据集的发布与解读|
+A|en|公司团队|team|Modal Blog|https://modal.com/blog|AI 基础设施|Serverless GPU 的技术深度长文|
+A|en|公司团队|team|Cerebras Blog|https://www.cerebras.ai/blog|AI 硬件、推理|晶圆级 AI 芯片的工程博客|
+A|en|公司团队|team|Evidently AI Blog|https://www.evidentlyai.com/blog|LLM 评估|LLM 评估与数据质量的清晰讲解|
+A|en|公司团队|team|Langfuse Blog|https://langfuse.com/blog|LLM 工程、可观测性|LLM 应用的工程实践|
+A|en|公司团队|team|Humanloop Blog|https://humanloop.com/blog|LLM 工程、评估|LLM 产品团队的实践笔记|
+A|en|公司团队|team|AWS Architecture Blog|https://aws.amazon.com/blogs/architecture/|云架构|AWS 架构案例库|
+A|en|公司团队|team|Databricks Blog|https://www.databricks.com/blog|数据、AI|数据与 AI 平台的工程博客|
+A|en|公司团队|team|Meta AI Blog|https://ai.meta.com/blog/|AI 研究|Meta AI 的研究与发布|
+A|zh|公司团队|team|美团技术团队|https://tech.meituan.com/|本地生活、工程|国内本地生活领域的技术博客代表|
+A|zh|公司团队|team|有赞技术|https://tech.youzan.com/|电商、零售|有赞的工程技术博客|
+A|zh|公司团队|team|凹凸实验室|https://aotu.io/|前端、体验|京东凹凸实验室的前端博客|
+B|en|公司团队|team|Pinecone Learning Center|https://www.pinecone.io/learn/|向量数据库、RAG|向量检索与 RAG 的入门讲解|
+B|en|公司团队|team|Ollama Blog|https://ollama.com/blog|本地推理、开源模型|本地跑模型的发布与说明|
+B|en|公司团队|team|LangChain Blog|https://blog.langchain.com/|LLM 框架|LangChain 的工程文章|
+B|en|公司团队|team|Anyscale Blog|https://www.anyscale.com/blog|Ray、分布式 Python|Ray 团队的工程博客|
+B|en|公司团队|team|Replicate Blog|https://replicate.com/blog|模型部署|开源模型部署的实践|
+B|en|公司团队|team|Mistral News|https://mistral.ai/news|开源 LLM|Mistral 的模型发布|
+B|zh|公司团队|team|百度 FEX|https://fex-team.github.io/|前端|百度前端团队的博客|已停更
+B|zh|公司团队|team|腾讯 AlloyTeam|https://www.alloyteam.com/|前端|腾讯 AlloyTeam 的前端博客|
+B|en|公司团队|team|Percona Database Blog|https://www.percona.com/blog/|MySQL、数据库|Percona 的数据库运维深度博客|
+B|en|公司团队|team|pganalyze Blog|https://pganalyze.com/blog|PostgreSQL|Postgres 性能的深入解析|
+B|en|个人|team|Bruce Momjian|https://momjian.us/|PostgreSQL|Postgres 核心贡献者的讲义与文章|
+B|en|个人|team|Depesz|https://www.depesz.com/|PostgreSQL|Depesz 的 Postgres 性能文章|
+B|en|个人|team|Robert Haas|https://rhaas.blogspot.com/|PostgreSQL|Postgres 核心贡献者的博客|

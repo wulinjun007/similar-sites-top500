@@ -1,0 +1,55 @@
+# tier|lang|type|category|name|url|tags|why|note
+# AI 工程与实践（英文）
+S|en|个人|ai-eng|Simon Willison|https://simonwillison.net/|LLM 工具、Prompt 注入、Datasette|几乎每日更新的 LLM 实战笔记，prompt injection 研究最常被引用的民间来源|
+S|en|个人|ai-eng|Lil' Log (Lilian Weng)|https://lilianweng.github.io/|Transformer、Agent、强化学习|长文把论文讲透，业内引用极多的个人技术博客|
+S|en|个人|ai-eng|Jay Alammar|https://jalammar.github.io/|图解 Transformer、GPT、BERT|用图把模型结构讲明白的代表作|
+S|en|个人|ai-eng|Eugene Yan|https://eugeneyan.com/|应用机器学习、LLM 模式、推荐系统|一线应用 ML 与 LLM 系统的实战模式总结|
+S|en|个人|ai-eng|Chip Huyen|https://huyenchip.com/|ML 系统、AI Engineering|《AI Engineering》作者，ML 系统设计讲义影响广泛|
+S|en|个人|ai-eng|Ahead of AI (Sebastian Raschka)|https://magazine.sebastianraschka.com/|LLM 研究、微调、推理|每月拆解 LLM 论文并附可运行代码|
+S|en|个人|ai-eng|Hamel Husain|https://hamel.dev/|LLM 评估、数据审查|把 LLM Evals 从玄学变成流程的实战派|
+S|en|个人|ai-eng|Andrej Karpathy|https://karpathy.ai/|神经网络、从零实现 GPT|手写 GPT 系列与直觉讲解，神经网络教学标杆|
+S|en|个人|ai-eng|colah's blog|https://colah.github.io/|可解释性、神经网络图解|神经网络可视化解释的标杆|
+S|en|个人|ai-eng|One Useful Thing (Ethan Mollick)|https://www.oneusefulthing.org/|生成式 AI 应用、教学实验|沃顿教授的生成式 AI 实用方法，实验与案例并重|
+S|en|小团队|ai-eng|Prompt Engineering Guide|https://www.promptingguide.ai/|提示工程、论文追踪|最系统的提示工程参考，持续跟进新论文|
+S|en|小团队|ai-eng|Latent Space|https://latent.space/|AI 工程、Agent、基础设施|AI 工程师社区与播客，深访一线团队|
+S|en|个人|ai-eng|Interconnects (Nathan Lambert)|https://www.interconnects.ai/|RLHF、后训练、开源模型|一线研究者对训练与开源模型的深度解读|
+S|en|小团队|ai-eng|Every · Chain of Thought|https://every.to/chain-of-thought|AI 写作、AI 工具实践|Dan Shipper 用 AI 做研究与创作的连续实验|
+A|en|个人|ai-eng|Jason Liu|https://jxnl.co/|结构化输出、RAG、推理优化|Instructor 作者的 LLM 工程笔记|
+A|en|个人|ai-eng|Maxime Labonne|https://mlabonne.github.io/blog/|微调、量化、DPO|每篇附可运行 Notebook 的 LLM 实操教程|
+A|en|个人|ai-eng|swyx|https://swyx.io/|AI Engineering、Learn in public|"Learn in public" 倡导者，AI Engineering 概念的推手|
+A|en|个人|ai-eng|Learn Prompting|https://learnprompting.org/|提示工程课程|免费、结构化的提示工程课程|
+A|en|个人|ai-eng|LLM Visualization|https://bbycroft.net/|LLM 内部结构|交互式 3D 展示 LLM 每一层在做什么|
+A|en|小团队|ai-eng|Machine Learning Mastery|https://machinelearningmastery.com/|机器学习实战教程|教程数量可观的机器学习实战博客|
+A|en|个人|ai-eng|Thorsten Ball|https://thorstenball.com/|Agent、终端工具|How to Build an Agent 系列作者|
+A|en|个人|ai-eng|Steve Yegge|https://steve-yegge.medium.com/|AI 编程、工程文化|观点鲜明的长文，近年聚焦 AI 辅助编程|
+A|en|个人|ai-eng|Understanding AI (Timothy B. Lee)|https://www.understandingai.org/|AI 论文解读、产业|清晰克制的 AI 论文与产业解读|
+A|en|个人|ai-eng|AI as Normal Technology (Sayash Kapoor)|https://www.normaltech.ai/|AI 评估、去泡沫|把 AI 当普通技术来冷静评估实际效果，原 AI Snake Oil|
+B|en|个人|ai-eng|Shreya Shankar|https://shreyashankar.com/|数据为中心 AI、LLM 评估|数据质量与 LLM 评估的一线研究|
+B|en|个人|ai-eng|John Langford|https://hunch.net/|机器学习理论|Vowpal Wabbit 作者的理论博客|
+# AI 研究、解读与通讯（英文）
+S|en|个人|ai-research|Stratechery (Ben Thompson)|https://stratechery.com/|科技战略、AI、平台经济|科技战略分析的标杆，近年以 AI 为主线|
+S|en|个人|ai-research|Benedict Evans|https://www.ben-evans.com/|科技宏观趋势、AI|每年一次的宏观趋势长文，数据与判断并重|
+S|en|个人|ai-research|Gwern Branwen|https://gwern.net/|机器学习、统计、研究方法|深不见底的研究笔记，考据与自实验并重|
+S|en|个人|ai-research|Michael Nielsen|https://michaelnotebook.com/|思维工具、科学方法、神经网络|《Neural Networks and Deep Learning》作者，随笔与工作笔记谈思维工具与元科学|
+S|en|小团队|ai-research|Distill|https://distill.pub/|交互式机器学习解释|把研究讲清楚的交互式期刊，存档仍是必读|已停更
+S|en|个人|ai-research|Stephen Wolfram|https://writings.stephenwolfram.com/|计算、AI、科学写作|长文拆解 ChatGPT 原理等，体系感极强|
+A|en|个人|ai-research|The Batch (DeepLearning.AI)|https://www.deeplearning.ai/the-batch/|AI 周报|吴恩达团队每周筛选的 AI 要闻与短评|
+A|en|个人|ai-research|Import AI (Jack Clark)|https://importai.substack.com/|AI 政策、技术周报|前 OpenAI 政策负责人的 AI 周报|
+A|en|个人|ai-research|Exponential View (Azeem Azhar)|https://www.exponentialview.co/|技术、能源、社会|技术指数与社会结构的交叉分析|
+A|en|个人|ai-research|Marcus on AI (Gary Marcus)|https://garymarcus.substack.com/|深度学习局限、AI 批评|知名批评者的持续写作，观点鲜明|
+A|en|个人|ai-research|Neel Nanda|https://www.neelnanda.io/|机制可解释性|新一代可解释性研究者公开分享的研究笔记与教程|
+A|en|个人|ai-research|Cold Takes (Holden Karnofsky)|https://www.cold-takes.com/|AI 风险、长期主义|关于 AI 风险与人类长期未来的长文|
+A|en|个人|ai-research|Joe Carlsmith|https://joecarlsmith.com/|AI 风险、哲学|把 AI 风险论证写得像哲学论文一样清楚|
+A|en|小团队|ai-research|Epoch AI|https://epoch.ai/latest|算力趋势、AI 预测|用数据跟踪算力、数据与 AI 能力趋势|
+A|en|小团队|ai-research|AI Impacts|https://aiimpacts.org/|AI 预测、证据整理|关于 AI 进展速度的量化证据整理|
+A|en|个人|ai-research|Katja Grace|https://meteuphoric.com/|AI 预测、决策|AI 研究者调查的发起者，思考克制|
+A|en|小团队|ai-research|Hazy Research|https://hazyresearch.stanford.edu/|ML 系统、基础模型|斯坦福实验室博客，系统与研究并重|
+A|en|社区|ai-research|AI Alignment Forum|https://www.alignmentforum.org/|对齐研究、安全|对齐研究者的核心讨论区|
+A|en|个人|ai-research|François Chollet|https://fchollet.substack.com/|智能、ARC、Keras 之父|关于智能与 ARC 奖的作者一手说明|
+B|en|个人|ai-research|Cameron Wolfe|https://cameronrwolfe.substack.com/|论文导读、深度学习|Deep (Learning) Focus，逐篇讲解论文|
+B|en|个人|ai-research|Last Week in AI|https://lastweekin.ai/|AI 周报、播客|每周 AI 新闻与访谈|
+B|en|个人|ai-research|TLDR AI|https://tldr.tech/ai|AI 快讯|每日三分钟的 AI 快讯|
+B|en|个人|ai-research|Ben's Bites|https://www.bensbites.com/|AI 工具、新闻|每日 AI 工具与产品动态|
+B|en|小团队|ai-research|The Rundown AI|https://www.therundown.ai/|AI 快讯|增长最快的每日 AI 通讯之一|
+B|en|小团队|ai-research|The Decoder|https://the-decoder.com/|AI 研究新闻|对论文报道相对准确的 AI 新闻站|
+B|en|个人|ai-research|Life Architect (Alan Thompson)|https://lifearchitect.ai/|AI 进展追踪|持续追踪模型能力与 AI 事件时间线|

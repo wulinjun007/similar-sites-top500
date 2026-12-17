@@ -1,0 +1,45 @@
+{
+  "checked_at": "2026-12-17",
+  "sites": {
+    "https://rachelbythebay.com/w/": {
+      "title": "rachelbythebay : Writing",
+      "via": "web_reader",
+      "note": "仅有 IPv6 地址，本机网络无法直连"
+    },
+    "https://securelist.com/": {
+      "title": "Securelist | Kaspersky’s threat research and reports",
+      "via": "r.jina.ai",
+      "note": ""
+    },
+    "https://www.opennet.ru/": {
+      "title": "Проект OpenNet - всё, что связано с открытым ПО",
+      "via": "r.jina.ai",
+      "note": ""
+    },
+    "https://eddycjy.com/": {
+      "title": "煎鱼",
+      "via": "r.jina.ai",
+      "note": "本机访问时 HTTPS 证书不匹配"
+    },
+    "https://www.brucelawson.co.uk/": {
+      "title": "Bruce Lawson's personal site",
+      "via": "web_reader",
+      "note": ""
+    },
+    "https://timharford.com/": {
+      "title": "Tim Harford, the Undercover Economist",
+      "via": "web_reader",
+      "note": ""
+    },
+    "https://www.publicbooks.org/": {
+      "title": "Homepage - Public Books",
+      "via": "web_reader",
+      "note": ""
+    },
+    "https://ai.meta.com/blog/": {
+      "title": "AI at Meta Blog",
+      "via": "web_reader",
+      "note": "本机访问返回 400"
+    }
+  }
+}

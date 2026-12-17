@@ -1,0 +1,15 @@
+# tier|lang|type|category|name|url|tags|why|note
+# AI 中文实践与知识库
+S|zh|个人|ai-zh|科学空间（苏剑林）|https://kexue.fm/|模型原理、NLP、数学|中文里最深入的模型原理长文，推导完整|
+S|zh|个人|ai-zh|宝玉的分享|https://baoyu.io/|AI 翻译、ChatGPT、Prompt|持续翻译与评注英文 AI 一手内容，中文圈重要信息源|
+S|zh|社区|ai-zh|WaytoAGI|https://www.waytoagi.com/|AI 知识库、提示词、学习路径|社区共建的 AI 百科，从入门到提示词都有整理|
+S|zh|个人|ai-zh|李宏毅|https://speech.ee.ntu.edu.tw/~hylee/|机器学习课程、LLM|台大教授的机器学习与 LLM 课程主页，讲义视频公开|
+A|zh|个人|ai-zh|歸藏|https://www.guizang.ai/|AI 工具评测、行业快评|更新极快的 AI 工具体验与行业观察|
+A|zh|社区|ai-zh|AI 工具集|https://ai-bot.cn/|AI 工具导航、教程|中文 AI 工具导航与上手教程|
+A|zh|个人|ai-zh|Guangzhengli|https://guangzhengli.com/|LLM 应用、LangChain、RAG|LLM 应用开发的中文系统教程|
+A|zh|社区|ai-zh|DataWhale|https://www.datawhale.cn/|开源学习、数据科学、LLM|开源学习社区，组队共学的教程丰富|
+B|zh|个人|ai-zh|Piglei|https://www.piglei.com/|Python、AI 辅助编程|Python 工程实践与 AI 编程的清醒思考|
+B|zh|个人|ai-zh|Phodal|https://www.phodal.com/|AI 辅助研发、架构|AI 辅助编程方法论的持续探索|
+B|zh|个人|ai-zh|pseudoyu|https://www.pseudoyu.com/|AI 工具、Web3、效率|工具测评与数字游民生活方式记录|
+B|zh|个人|ai-zh|Randy Lu|https://lutaonan.com/|独立开发、AI 编程|独立开发者手记，AI 编程实战细节多|
+B|zh|个人|ai-zh|池建强 MacTalk|https://macshuo.com/|软件、AI、创作|软件与 AI 领域的随笔与观察|

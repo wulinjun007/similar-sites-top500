@@ -1,0 +1,54 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 补充候选：安全、人文、产品、导读（第一轮后补）
+A|en|小团队|security|The Citizen Lab|https://citizenlab.ca/|定向攻击、隐私研究|多伦多大学针对定向攻击与隐私的调查研究|
+A|en|个人|security|Daniel Miessler|https://danielmiessler.com/|AI 安全、Unsupervised Learning|持续十余年的安全与 AI 周报|
+A|en|个人|security|Orange Tsai|https://blog.orange.tw/|Web 安全、利用研究|DEVCORE 研究员的重磅漏洞复盘|
+A|en|小团队|security|DEVCORE Blog|https://devco.re/blog/|渗透测试、漏洞研究|台湾 DEVCORE 的漏洞研究文章|
+A|en|个人|security|Neil Madden|https://neilmadden.blog/|密码学、JWT|密码学工程师对协议与库的批判性分析|
+A|en|个人|security|lcamtuf|https://lcamtuf.coredump.cx/|底层安全、硬件|《Silence on the Wire》作者的逆向与硬件实验|
+A|en|个人|security|djb (cr.yp.to)|https://cr.yp.to/|密码学、qmail|Daniel J. Bernstein 的技术文章与工具|
+B|en|个人|security|Jean-Philippe Aumasson|https://www.aumasson.jp/|密码学|密码学家的研究与工程笔记|
+B|en|个人|security|Sam Curry|https://samcurry.net/|漏洞研究|高影响力漏洞的研究复盘|
+B|en|公司团队|security|SentinelOne Labs|https://www.sentinelone.com/labs/|威胁研究|SentinelOne 实验室的研究文章|
+B|en|公司团队|security|Unit 42|https://unit42.paloaltonetworks.com/|威胁研究|Palo Alto Networks 的威胁研究|
+B|en|公司团队|security|Check Point Research|https://research.checkpoint.com/|威胁研究|Check Point 的漏洞与威胁研究|
+B|en|公司团队|security|ESET WeLiveSecurity|https://www.welivesecurity.com/|威胁研究|ESET 的安全研究与新闻|
+B|en|公司团队|security|Google Threat Intelligence|https://cloud.google.com/blog/topics/threat-intelligence|威胁情报|Google（原 Mandiant）的威胁情报报告|
+B|en|公司团队|security|Volexity|https://www.volexity.com/blog/|事件响应、威胁研究|事件响应公司的调查研究|
+B|en|媒体|security|The Hacker News|https://thehackernews.com/|安全新闻|安全圈最常看的新闻站|
+B|en|媒体|security|BleepingComputer|https://www.bleepingcomputer.com/|安全新闻、技术支持|安全新闻与技术支持指南|
+B|en|媒体|security|Risky Business|https://risky.biz/|安全新闻、播客|每周安全新闻与播客|
+B|zh|社区|security|先知社区|https://xz.aliyun.com/|漏洞分析、技术文章|阿里云先知的技术文章社区|
+B|zh|公司团队|security|奇安信威胁情报中心|https://ti.qianxin.com/|威胁情报|奇安信的威胁情报报告|
+A|en|小团队|humanities|Roots of Progress|https://rootsofprogress.org/|进步研究、历史|Jason Crawford 关于人类进步的研究与书评|
+A|en|个人|humanities|Overcoming Bias (Robin Hanson)|https://www.overcomingbias.com/|经济学、未来|经济学家关于偏见与未来的长期博客|
+A|en|个人|humanities|The Intrinsic Perspective (Erik Hoel)|https://www.erikhoel.substack.com/|神经科学、文学、思想|神经科学家的跨学科随笔|
+A|en|小团队|humanities|Psyche|https://psyche.co/|心理学、生活|Aeon 旗下关于心理与美好生活的杂志|
+A|en|小团队|humanities|1000-Word Philosophy|https://1000wordphilosophy.com/|哲学入门|千字讲清一个哲学问题|
+A|en|小团队|humanities|Stanford Encyclopedia of Philosophy|https://plato.stanford.edu/|哲学参考|哲学最权威的开放百科|
+B|en|个人|humanities|Conversable Economist|https://conversableeconomist.com/|经济学|经济学家的书评与评论|
+B|en|个人|humanities|Econbrowser|https://econbrowser.com/|宏观经济学|经济学家的宏观经济分析|
+B|en|个人|humanities|Information Processing (Steve Hsu)|https://infoproc.blogspot.com/|物理、基因组学、AI|理论物理学家的跨界笔记|
+B|en|小团队|humanities|Palladium Magazine|https://www.palladiummag.com/|社会、未来|关于社会与未来的长文杂志|
+B|en|小团队|humanities|Public Books|https://www.publicbooks.org/|学术、书评|学者撰写的书评与文化评论|
+B|en|小团队|humanities|LA Review of Books|https://lareviewofbooks.org/|书评|学术味浓厚的书评杂志|
+B|en|小团队|humanities|Lithub|https://lithub.com/|文学、书评|文学资讯与书评|
+B|en|个人|humanities|Futility Closet|https://www.futilitycloset.com/|奇闻、趣事|每天一件冷知识的收藏夹|
+B|en|媒体|humanities|Big Think|https://bigthink.com/|思想、科普|专家观点与科普文章|
+S|en|小团队|product|First Round Review|https://review.firstround.com/|创业、领导力、产品|创业公司创始人与高管的深度访谈|
+A|en|个人|product|Aswath Damodaran|https://pages.stern.nyu.edu/~adamodar/|估值、公司财务|“估值大师”的讲义、数据与博客|
+A|en|个人|product|Naval|https://nav.al/|创业、财富、幸福|Naval Ravikant 的格言与长文|
+B|en|小团队|product|Product Talk|https://www.producttalk.org/|产品管理|Melissa Perri 的产品管理文章|
+B|en|小团队|product|Mind the Product|https://www.mindtheproduct.com/|产品管理|全球产品管理人社区的文章|
+B|en|个人|product|Jonathan Stark|https://jonathanstark.com/|咨询、定价|按价值定价的倡导者|
+B|en|个人|product|Justin Welsh|https://justinwelsh.me/|一人公司|一人公司的运营记录|
+B|en|个人|product|Thomas Frank|https://thomasjfrank.com/|效率、创作|效率与内容创作的实用笔记|
+B|en|小团队|product|Failory|https://www.failory.com/|创业失败案例|创业失败案例访谈与复盘|
+B|en|小团队|product|Acquired|https://www.acquired.fm/|公司史、播客|大公司成长史的深度播客|
+B|en|个人|product|Kyla Scanlon|https://kyla.io/|经济、叙事|把经济讲得通俗的年轻写作者|
+B|en|小团队|product|Y Combinator Blog|https://www.ycombinator.com/blog|创业、建议|Y Combinator 的创业建议与创始人故事|
+A|en|社区|curation|MetaFilter|https://www.metafilter.com/|社区、链接|老牌高质量链接社区|
+B|en|社区|curation|Tildes|https://tildes.net/|社区、讨论|邀请制的冷静讨论社区|
+B|en|媒体|curation|Boing Boing|https://boingboing.net/|奇闻、科技|“奇妙事物目录”老牌群博|
+B|en|个人|curation|Swissmiss|https://www.swissmiss.com/|设计、链接|Tina Roth Eisenberg 的设计链接博客|
+B|en|媒体|eng-en|Hackaday|https://hackaday.com/|硬件、创客|每天一件硬件黑客作品|

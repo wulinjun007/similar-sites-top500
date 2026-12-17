@@ -1,0 +1,82 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 中文个人独立博客补充（来源：timqian/chinese-independent-blogs、indi.blog 目录、开往成员列表、V2EX 与博客园推荐帖；只按首页信息初判，未通读正文）
+A|zh|个人|eng-zh|肘子的 Swift 记事本|https://fatbobman.com/|Swift、SwiftUI、Core Data|专注 Swift、SwiftUI 与 Core Data 的知名个人博客|
+B|zh|个人|ai-zh|Tony's Lab|https://u1-lab.xiaoxia.io/|AI Agent、模型工程、AI 编程|以源码级拆解与实测数据整理 AI Agent 与模型工程笔记，更新极频繁|
+B|zh|个人|ai-zh|青雲的博客|https://www.echovic.com/|AI Coding Agent、源码解析|系统拆解 Codex、DeepSeek Harness 等 Coding Agent 的工程实现|
+B|zh|个人|ai-zh|Zoe's Blog|https://zoe.im/|AI Infra、LLM Serving、推理优化|AI Infra 工程师记录 LLM 推理基础设施与造工具的过程|
+B|zh|个人|ai-zh|Sagasu|https://www.sagasu.art/|AI 做产品、Spec 驱动开发|持续复盘用 AI 做产品的实验，更新密集|部分内容需会员
+B|zh|个人|ai-zh|创见思考|https://www.fengcan.net/|AI 实践、读书、人生决策|一位心内科医生写 AI 实践、阅读与决策的长文随笔，视角独特|
+B|zh|个人|ai-zh|杨轩｜创业、投资与 AI 实践|https://yangxuan.ai/|AI 研究方法、创业、投资|创业者写“怎样让 AI 的研究结果可复用”等可操作的工作方法|
+B|zh|个人|ai-zh|技术派罗恩|https://luoruihuan.top/|AI Agent 工程、全栈开发|全栈工程师记录 AI Agent 工程与独立产品的真实项目复盘|
+B|zh|个人|ai-zh|OpenGEO|https://opengeo.page/|AI 搜索、信息引用测量|公开记录豆包、DeepSeek、Kimi 等如何选择和引用信息来源的数据型研究|
+B|zh|个人|ai-zh|Log4D|https://blog.alswl.com/|AI Native 工作流、编程、读书|有“AI Native 实践”系列长文，记录把完整任务交给 Agent 调度的工作方式|
+C|zh|个人|ai-zh|Leo Lu｜AI 应用与产品实践|https://lu.wiki/|AI 产品、智能体工程|记录 AI 产品落地与智能体工程，含作品与开源项目|
+C|zh|个人|ai-zh|阿東的AI手记|https://antonailog.com/|AI 产品、AI 编程、Skill|AI 产品经理用 AI 做产品、造 Skill 的实践记录|
+C|zh|个人|ai-zh|Latent Grove · 潜野|https://blog.dimtide.com/|LLM、Agent、AI 应用开发|AI 应用开发者关于 LLM 与 Agent 的长文和公开学习笔记|
+C|zh|个人|ai-zh|研究工程笔记|https://timyefi.github.io/|AI、Skill 工程化、研究方法|关于 AI 如何落到研究工作中的方法论，每篇来自具体实践|
+C|zh|个人|ai-zh|Data4Fun|https://data4fun.cc/|数据分析、AI Skill、提示词|有 AI Skill 实战指南、如何用 AI 接手新项目等实操长文|
+C|zh|个人|ai-zh|胡拉图说|https://hulatu.com/|AI、效率工具、Mac、写作|工科研究生分享 AI、Mac 与效率工具经验，兼有周刊|
+C|zh|个人|ai-zh|远飞闲记|https://leonhe.cn/|AI Agent 实践、阅读、思考|记录一个人加一个 Agent 上线小游戏等 AI 实践|
+C|zh|个人|ai-zh|拾月的博客|https://www.skyue.com/|产品经理、AI 编程、投资|产品经理记录用 Codex 等工具做 AI 编程的一线实践与反思|
+C|zh|个人|ai-zh|ChrAlpha's Blog|https://blog.ichr.me/|Coding Agent、终端工具|记录把 Claude Code、Codex 终端还原成聊天界面等折腾细节|
+B|zh|个人|eng-zh|清霜之辰|https://h89.cn/|Android 系统、车载座舱、端侧 AI|源码级拆解 Android Framework 与端侧 AI 部署，附真机数据|
+B|zh|个人|eng-zh|土法炼钢兴趣小组|https://quant67.com/|Linux 内核、存储与网络、LLM 基础设施|按工程问题组织的内核、存储、网络与 LLM 基础设施笔记|
+B|zh|个人|eng-zh|犀利豆的博客|https://xilidou.com/|Java 后端、源码分析、Agent Harness|专注 Java、Redis、Dubbo 源码分析，同时探索 AI 编程工程化|
+B|zh|个人|eng-zh|Nicksxs's Blog|https://nicksxs.me/|Java 运行时、生产诊断、大模型推理|深入 Java 运行时与生产诊断，并记录低成本大模型推理实践|
+B|zh|小团队|eng-zh|二丫讲梵|https://wiki.eryajf.net/|运维、Kubernetes、Docker、学习周刊|体系化的运维与编程知识库，长期更新学习周刊|
+B|zh|个人|eng-zh|est の 输入 输出和出入|https://blog.est.im/|编程、创业、互联网观察|长期更新的个人博客，记录技术、产品与互联网观察，文章量大|
+B|zh|个人|eng-zh|陈少文的网站|https://www.chenshaowen.com/|AI、云原生、DevOps|关注 AI 与云原生，写“万物皆需沙箱”等 AI 时代运维方法|
+B|zh|个人|eng-zh|豌豆花下猫（Python猫）|https://pythoncat.top/|Python、PEP 翻译、周刊|“Python 为什么系列”与 PEP 中文翻译，附 Python 潮流周刊|
+B|zh|个人|eng-zh|XINDOO的博客|https://zxs.io/|Java、算法、计算机原理|十余年技术博客，覆盖 Java、算法与系统原理|
+B|zh|个人|eng-zh|谢乾坤 · Kingname|https://kingname.info/|Python、爬虫、数据挖掘、AI 应用|《Python 爬虫开发 从入门到实战》作者的技术与认知升级文章|
+B|zh|个人|eng-zh|Glumes|https://glumes.com/|音视频开发、App 开发|从音视频开发到独立做 App，技术文章与个人思考并存|
+B|zh|个人|eng-zh|卡瓦邦噶！|https://www.kawabangga.com/|SRE、Vim、Python、运维方法论|声明不含 AI 生成内容的原创博客，Vim、Python 系列与运维方法论有深度|
+B|zh|个人|eng-zh|依云's Blog|https://blog.lilydjwg.me/|Linux、系统编程、开源|关于 Linux 系统、安全与开源软件的技术笔记|
+B|zh|个人|eng-zh|重归混沌的BLOG|https://blog.gotocoding.com/|游戏服务器、Lua、网络编程|游戏服务端与脚本引擎方向的程序设计文章|
+B|zh|个人|eng-zh|剑毅阁志 - 王福强的博客|https://afoo.me/|软件架构、创业、技术管理|《Spring 揭秘》作者、架构师关于架构与研发管理的思考|
+B|zh|个人|tutorials|深入高可用系统原理与设计|https://www.thebyte.com.cn/|分布式系统、高可用、云原生|个人维护的在线开放书籍，讲解大规模高可用系统的原理与设计|
+C|zh|个人|eng-zh|阿尔的代码屋|https://blog.algieba12.cn/|LLM 微调、RAG、Flutter|系统记录 LLM 微调、RAG 架构与 Flutter 测试工程化|
+C|zh|个人|eng-zh|HJ的技术杂谈|https://www.rowkey.cn/|企业 AI 落地、AI 编码、技术管理|面向技术负责人，讨论引入 AI 编码后团队交付流程与协作的问题|
+C|zh|个人|eng-zh|阁子 · dfine's Blog|https://dfine.tech/|Agent 架构、LLM、Rust|写 Agent 上下文管理等技术笔记，附带自研的开源终端与工具|
+C|zh|个人|eng-zh|码录集 CoderLog|https://www.coderlog.net/|C#、.NET、Blazor、AI 工具|专注 C#/.NET 与 AI 工具开发，提供按目的导航的系列教程|
+C|zh|个人|eng-zh|杰哥的小笔记|https://jia.je/|运维、Ceph、嵌入式、知识库|面向实操的运维、硬件与嵌入式笔记，附独立知识库栏目|
+C|zh|个人|eng-zh|运维咖啡吧|https://blog.ops-coffee.cn/|运维、DevOps、自动化|含 ELK、LDAP、Django、DevOps 等成体系系列的运维博客|
+C|zh|个人|eng-zh|范叶亮 · Leo Van|https://leovan.me/|数据科学、算法、编程|数据科学从业者关于算法、工程与思考的个人网站|
+C|zh|个人|eng-zh|谭新宇的博客|https://tanxinyu.work/|分布式存储、Kubernetes、源码阅读|“从源码理解 KubeRay 与 Volcano”等源码与论文笔记|
+C|zh|个人|eng-zh|侯锐的思考与分享|https://www.nosuchfield.com/|大数据、分布式系统、读书笔记|涵盖 Hive、GFS、Raft 等底层原理的技术探索与读书笔记|
+C|zh|个人|eng-zh|道轲的博客 · Dorck's Blog|https://dorck.cn/|Android 开发、开源、Skill|App 开发者的技术随笔，写把文章发布流程做成可复用 Skill 的实践|
+C|zh|个人|eng-zh|I'm OWenT|https://owent.net/|C++、后端、分布式通信|多年积累的服务端通信库、性能测试等底层技术文章|
+C|zh|个人|eng-zh|Evan Windproof|https://evanwindproof.top/|操作系统、系统编程、人机协作|写纯文本浏览器、人机合作数学实验等开源实验|
+C|zh|个人|eng-zh|Chancel's blog|https://www.chancel.me/|DevOps、容器、Linux 运维|DevOps、Incus 与 Docker 及家庭网络改造的实操记录|
+C|zh|个人|eng-zh|Wener Live & Life|https://wener.me/|个人知识库、技术笔记|持续构建的个人知识库，并提供可检索的公开 MCP 入口|
+C|zh|个人|frontend|icodex|https://icodex.me/|前端、React、TypeScript、AI|每周更新的“前端与 AI 技术周报”及前端工程实践文章|
+C|zh|个人|frontend|粥里有勺糖|https://sugarat.top/|前端、JavaScript、Node.js、Vue|大前端学习笔记与系列教程，含免费的 Node.js 入门教程|
+C|zh|个人|frontend|晚晴幽草轩|https://jeffjade.com/|Web 大前端、快应用、效率工具|专注 Web 大前端与优质工具分享，也写认知偏差等思维类文章|
+C|zh|个人|frontend|CSS森林|https://www.cssforest.org/|前端、交互设计、AI 观察|腾讯前端工程师关于交互设计、组织与 AI 时代生产力的思考|
+B|zh|个人|learning|卡片创作实验室|https://www.cnfeat.com/|卡片写作、认知科学、刻意练习|“笨方法实验室”创始人，专注卡片创作与写作系统的方法论博客|另有付费手册与课程
+B|zh|个人|learning|Owen|https://www.owenyoung.com/|注意力管理、读书、笔记|以 Posts、Thoughts、Links、Quotes 组织的个人知识库，关注注意力管理|
+C|zh|个人|learning|欧雷流|https://ourai.ws/|前端、知识管理、工作流、写作|探索“知识＋工作流”提效，255 篇文章并配有日报周报体系|
+C|zh|个人|learning|LearnData 开源笔记|https://newzone.top/|效率方法、开源工具、知识管理|可自行部署的开源中文知识库，聚合博客、工具笔记与 AI 提示词库|
+C|zh|个人|learning|局域自由博客|https://localfreedom.pages.dev/|本地优先、隐私、离线工具|梳理离线与本地化技术栈以摆脱在线服务监控|
+C|zh|个人|learning|彭宏豪的个人博客|https://penghh.fun/|效率工具、Mac、独立开发|“效率工具指南”作者的独立站，分享 Mac 与效率软件心得|
+C|zh|个人|learning|小陶持续精进|https://whyya.xyz/|Notion、Obsidian、快捷指令|分享 Notion、Obsidian、快捷指令等效率工具经验与自制产品|
+C|zh|个人|learning|陈杨树下 By DemoChen|https://demochen.com/|阅读、效率工具、日记方法|每周一本书，记录阅读、数据与效率，有 1700 多天日记的方法反思|
+C|zh|个人|learning|CatCoding|https://catcoding.me/|编程学习、写作、知识管理|关于编程学习、写作经验与知识管理工具的精选文章集合|
+C|zh|个人|learning|M-x Chris-An-Emacser|https://chriszheng.science/|Emacs、学术写作、科研工具|Emacs 爱好者关于学术写作与科研工具的笔记|
+C|zh|个人|learning|KAIX.IN|https://kaix.in/|写作、思考、阅读|声明不出现 AI 生成文章的纯文字博客，“写作作为一种思考”|
+C|zh|个人|learning|Dennis - 专注个人成长|https://domon.cn/|GTD、任务管理、知识管理|围绕 GTD、任务与知识管理的个人成长博客，每月发布阅读书摘|
+B|zh|个人|product|扯氮集|https://weiwuhui.com/|互联网、创业、传媒、商业观察|建于 2007 年的资深互联网评论博客，不跟风、观点独立|
+C|zh|个人|product|独元殇 Web 出海|https://ccgxk.com/|Web 出海、SEO、独立开发|每日更新的 Web 出海、AI 与独立开发实战记录，附自制在线工具|
+C|zh|个人|product|张洪Heo|https://blog.zhheo.com/|产品设计、独立开发、设计|产品设计师兼独立开发者分享设计与科技生活|
+C|zh|个人|product|愆伏 - 互联网杂谈|https://tortorse.com/|产品、设计、AI、互联网|五百多篇日志的互联网从业者杂谈，近期关注 AI 能力边界的思辨|
+C|zh|个人|product|王佳冬中文博客|https://wjd.name/|产品、移动互联、知识管理|设有知识管理、移动互联、观点等栏目的长期博客|
+C|zh|个人|product|Daniel的随想|https://superdaniel.cn/|一人公司、独立开发、产品|杭州一人公司创业者用 AI 做学习与经营工具的实践记录|
+C|zh|个人|product|见字如面|https://hiwannz.com/|产品、思考、生活、AI|产品人的思考随笔，文字克制有洞察|
+C|zh|个人|product|maxOS - 探索产品设计的科学|https://maxoxo.me/|产品设计、SaaS、增长|2013 年起持续写作的产品设计与增长博客|
+C|zh|个人|product|云游君的小站|https://www.yunyoujun.cn/|独立开发、设计、开源、前端|集博客、项目橱窗与独立 App 制作记录的个人小站|
+B|zh|个人|humanities|胡涂说|https://hutusi.com/|编程语言、Ruby、Agent、读书|有“Agent 时代的编程语言”等长文，并持续整理好奇心周刊|
+B|zh|个人|humanities|王登科-DK博客|https://greatdk.com/|AI 与社会、互联网、创业|关于 AI、效率与人文的思辨随笔，如《庄子不会喜欢 AI》|
+B|zh|个人|humanities|随轩 – 古雴的哲学茶馆|https://yilinhut.net/|科学史、技术哲学、AI 伦理|按主题组织的千余篇长文，含“为人工智能立心”等系列|
+B|zh|个人|science|橙树志 · citydatum|https://citydatum.cn/|城市、数据分析、数据可视化|用供需与选址数据分析做城市观察，专业领域与人文随笔结合|
+C|zh|个人|humanities|土木坛子|https://tumutanzi.com/|科研学习、投资实操、信息技术|分享投资实操、信息技术与国外见闻的长期博客|
+C|zh|个人|humanities|凡人琐忆|https://blog.qizhen.xyz/|AI 与编程、教育、社会观察|程序员写 AI 时代的软件开发、教育与社会观察的随笔集|

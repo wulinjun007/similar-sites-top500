@@ -1,0 +1,32 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 学习方法、知识管理与数字花园
+S|en|个人|learning|Maggie Appleton|https://maggieappleton.com/|数字花园、设计工程|数字花园概念的传播者，文章配图精美|
+S|en|个人|learning|Andy Matuschak|https://andymatuschak.org/|常青笔记、学习科学|Evergreen Notes 的提出者，笔记与学习研究|
+S|en|个人|learning|Farnam Street|https://fs.blog/|心智模型、决策|心智模型与决策思维最流行的博客|
+S|en|个人|learning|Anne-Laure Le Cunff|https://nesslabs.com/|神经科学、元认知|把认知科学变成可执行的学习方法|
+S|en|个人|learning|Tiago Forte (Forte Labs)|https://fortelabs.com/|第二大脑、效率|《打造第二大脑》作者的方法论|
+S|en|个人|learning|Cal Newport|https://calnewport.com/|深度工作、注意力|《深度工作》作者的长期博客|
+S|en|个人|learning|Craig Mod|https://craigmod.com/|阅读、写作、行走|关于书籍、设计与行走的长篇随笔|
+S|en|个人|learning|David Perell|https://perell.com/|写作、在线教育|Write of Passage 创始人的写作思考|
+S|en|个人|learning|Austin Kleon|https://austinkleon.com/|创作、分享|《Steal Like an Artist》作者的创作随笔|
+S|en|个人|learning|James Clear|https://jamesclear.com/|习惯、写作|《原子习惯》作者的文章库|
+S|en|个人|learning|Scott H. Young|https://www.scotthyoung.com/|学习法、自学|Ultralearning 作者的学习实验|
+A|en|个人|learning|Ali Abdaal|https://aliabdaal.com/|效率、学习|把效率研究讲得轻松的创作者|
+A|en|个人|learning|Nat Eliason|https://www.nateliason.com/|学习、写作|阅读面极广的写作者|
+A|en|个人|learning|Mark Manson|https://markmanson.net/|人生策略、写作|直率的人生与写作文章|
+A|en|个人|learning|Nick Milo|https://www.linkingyourthinking.com/|笔记、链接思考|LINKING YOUR THINKING 方法创始人|
+A|en|个人|learning|Tom Critchlow|https://tomcritchlow.com/|数字花园、网络写作|关于网络写作与数字花园的实验|
+A|en|个人|learning|Chris Aldrich|https://boffosocko.com/|IndieWeb、笔记|IndieWeb 与个人知识管理的长期实践者|
+A|en|个人|learning|Robb Knight|https://rknight.me/|独立网络、开发|独立网站与工具的持续建设者|
+A|en|个人|learning|Manuel Moreale|https://manuelmoreale.com/|博客、独立网络|为个人博客奔走呼唤的写作者|
+A|en|个人|learning|Dave Winer|https://scripting.com/|博客、RSS|博客与 RSS 的奠基者仍在更新|
+A|en|个人|learning|Joel Hooks|https://joelhooks.com/|学习、创作|Egghead 联合创始人的笔记|
+B|en|个人|learning|Raptitude|https://www.raptitude.com/|习惯、生活哲学|关于日常生活的长期随笔|
+B|en|个人|learning|Zen Habits|https://zenhabits.net/|极简、习惯|Leo Babauta 的极简生活博客|
+B|en|个人|learning|Ryan Holiday|https://ryanholiday.net/|斯多葛、写作|斯多葛哲学的现代写作者|
+B|en|小团队|learning|The Creative Independent|https://thecreativeindependent.com/|创作、访谈|艺术家与创作者的深度访谈|
+B|en|小团队|learning|99% Invisible|https://99percentinvisible.org/|设计、城市、播客|关于设计与城市看不见的细节|
+# 学习与知识管理（中文）
+A|zh|社区|learning|PKMer|https://pkmer.cn/|Obsidian、知识管理|中文 Obsidian 与知识管理社区|
+A|zh|小团队|learning|产品沉思录|https://pmthinking.com/|产品、思维、精选|少楠的产品与思维精选通讯|
+B|zh|小团队|learning|flomo 101|https://help.flomoapp.com/|笔记、知识管理|flomo 的官方笔记方法手册|

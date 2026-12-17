@@ -1,0 +1,31 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 编程与工程（中文，个人为主）
+S|zh|个人|eng-zh|阮一峰的网络日志|https://www.ruanyifeng.com/|科技、编程、周刊|《科技爱好者周刊》影响了一代中文开发者|
+S|zh|个人|eng-zh|酷壳 CoolShell|https://coolshell.cn/|编程、架构、工程|陈皓留下的中文技术写作标杆|作者已故，存档
+S|zh|个人|eng-zh|onevcat（王巍）|https://onevcat.com/|iOS、Swift|iOS 与 Swift 深度文章的代表作者|
+S|zh|个人|eng-zh|云风的编程技术博客|https://www.codingnow.com/|游戏、Go、C|二十余年的游戏服务端与编程思考|
+S|zh|个人|eng-zh|Fenng|https://dbanotes.net/|互联网、软件、创业|冯大辉持续二十年的互联网观察|
+A|zh|个人|eng-zh|唐巧的技术博客|https://www.devtang.com/|iOS、创业|《iOS 开发进阶》作者的长期博客|
+A|zh|个人|eng-zh|Draveness|https://draven.co/|iOS、编译器、Go|源码分析与计算机基础的中文长文|
+A|zh|个人|eng-zh|Harttle|https://www.harttle.com/|前端工程、编译、算法|重视原理与细节的工程博客|
+A|zh|个人|eng-zh|Tony Bai|https://tonybai.com/|Go、Go Runtime|Go 语言深度解析的中文代表站|
+A|zh|个人|eng-zh|鸟窝|https://colobu.com/|Go、分布式、云原生|高产且覆盖面广的 Go 与云原生博客|
+A|zh|个人|eng-zh|煎鱼的深夜书房|https://eddycjy.com/|Go、编程、职场|《Go 语言编程之旅》作者的持续输出|
+A|zh|个人|eng-zh|HollisChuang|http://www.hollischuang.com/|Java、并发、面试|Java 与并发的系统化中文讲解|仅 HTTP 可访问，HTTPS 证书已过期
+A|zh|个人|eng-zh|谢益辉|https://yihui.org/|R、统计、可重复研究|knitr 与 bookdown 作者的统计与工具笔记|
+A|zh|个人|eng-zh|sunnyxx（孙源）|https://blog.sunnyxx.com/|iOS、编程|iOS 开发者的技术与思考|
+A|zh|个人|eng-zh|Gityuan|https://gityuan.com/|Android、Framework|Android Framework 源码分析的系统整理|
+A|zh|个人|eng-zh|Weishu|https://weishu.me/|Android、逆向|Taichi 与 EdXposed 作者的技术文章|
+A|zh|个人|eng-zh|crossoverJie|https://crossoverjie.top/|Java、中间件|Java 中间件与开源项目实践|
+A|zh|个人|eng-zh|程序猿 DD|https://blog.didispace.com/|Spring Boot、Spring Cloud|Spring 系列教程的代表性中文博客|
+A|zh|个人|eng-zh|芋道源码|https://www.iocoder.cn/|源码解析、Java|以源码解析与实战为特色的中文站|
+A|zh|个人|eng-zh|江南一点雨|https://www.javaboy.org/|Spring Boot、Security|Spring Boot 与 Security 的系列教程|
+A|zh|小团队|eng-zh|数据库内核月报|http://mysql.taobao.org/monthly/|MySQL、数据库内核|淘宝数据库团队留下的内核月报存档|已停更
+B|zh|个人|eng-zh|ibireme|https://blog.ibireme.com/|iOS、渲染|iOS 渲染与性能的经典文章|已停更
+B|zh|个人|eng-zh|四火的 Readings|https://www.raychase.net/|软件、工程、阅读|工程师的读书与技术思考|
+B|zh|个人|eng-zh|Tim Yang|https://timyang.net/|架构、互联网|架构与互联网产品的长期观察|
+B|zh|个人|eng-zh|Tinyfool|https://tinyfool.com/|创业、编程、英语|老一代独立开发者的人生与编程记录|
+B|zh|个人|eng-zh|张涛的开源实验室|https://kymjs.com/|Android、开源|Android 开源项目作者的技术博客|
+B|zh|个人|eng-zh|颜海镜|https://yanhaijing.com/|前端、JavaScript|前端工程师的长期技术博客|
+B|zh|小团队|eng-zh|泰晓科技|https://tinylab.org/|Linux、嵌入式|Linux 内核与嵌入式技术的中文社区|
+B|zh|个人|eng-zh|C++ 那些事|https://light-city.github.io/|C++|C++ 知识点的系统整理|

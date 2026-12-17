@@ -1,0 +1,80 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 前端、设计与交互（英文）
+S|en|个人|frontend|Josh W. Comeau|https://www.joshwcomeau.com/|CSS、React、交互式教学|把 CSS 与 React 讲得最有趣的交互式博客|
+S|en|个人|frontend|Dan Abramov|https://overreacted.io/|React、JavaScript、写作|React 核心开发者的个人文章|
+S|en|个人|frontend|Addy Osmani|https://addyosmani.com/|性能、Chrome、工程|Chrome 团队工程师的工程与性能笔记|
+S|en|个人|frontend|Harry Roberts|https://csswizardry.com/|CSS 架构、性能|CSS 工程化最有影响力的顾问博客|
+S|en|个人|frontend|Sara Soueidan|https://www.sarasoueidan.com/|SVG、可访问性、CSS|SVG 与可访问性的深度教程|
+S|en|个人|frontend|Lea Verou|https://lea.verou.me/|CSS、颜色、开源|CSS 工作组受邀专家的研究与文章|
+S|en|个人|frontend|Jake Archibald|https://jakearchibald.com/|JavaScript、性能、漫画|Google 工程师的技术漫画与深度文章|
+S|en|个人|frontend|Butterick's Practical Typography|https://practicaltypography.com/|排版、字体、写作|网页上最实用的排版指南|
+S|en|个人|frontend|Robin Rendle|https://robinrendle.com/|网页、排版、写作|关于网页设计与排版的好看又好读的随笔|
+S|en|小团队|frontend|Nielsen Norman Group|https://www.nngroup.com/articles/|UX 研究、可用性|循证 UX 研究最权威的文章库|
+S|en|小团队|frontend|Baymard Institute|https://baymard.com/blog|电商 UX、可用性研究|电商用户体验的实证研究|
+S|en|小团队|frontend|Smashing Magazine|https://www.smashingmagazine.com/|前端、设计、性能|前端与设计的深度长文老牌杂志|
+S|en|小团队|frontend|CSS-Tricks|https://css-tricks.com/|CSS、前端|CSS 学习者绕不开的站点|
+S|en|公司团队|frontend|web.dev|https://web.dev/|性能、PWA、最佳实践|Google 团队的现代 Web 最佳实践|
+S|en|公司团队|frontend|MDN Web Docs|https://developer.mozilla.org/|Web 标准、参考文档|Web 技术最权威的参考文档|
+S|en|个人|frontend|Axel Rauschmayer|https://2ality.com/|JavaScript、TypeScript|JavaScript 与 TypeScript 的系统讲解|核验时首页显示“暂时下线”
+A|en|个人|frontend|Kent C. Dodds|https://kentcdodds.com/|React、测试|React 与测试实践的代表作者|
+A|en|个人|frontend|Ahmad Shadeed|https://ishadeed.com/|CSS、调试、可访问性|CSS 实战案例的细致拆解|
+A|en|个人|frontend|Zell Liew|https://zellwk.com/|CSS、JavaScript|前端基础与工程的清晰教程|
+A|en|个人|frontend|Kevin Powell|https://www.kevinpowell.co/|CSS、响应式|CSS 教学最受欢迎的讲解者之一|
+A|en|个人|frontend|Manuel Matuzović|https://www.matuzo.at/|HTML、可访问性|可访问性问题的持续记录|
+A|en|个人|frontend|Heydon Pickering|https://heydonworks.com/|可访问性、CSS|幽默而深刻的可访问性写作|
+A|en|个人|frontend|Scott O'Hara|https://www.scottohara.me/|可访问性|可访问性组件的实践笔记|
+A|en|个人|frontend|Adrian Roselli|https://adrianroselli.com/|可访问性、HTML|可访问性与语义化的长期倡导者|
+A|en|个人|frontend|Bruce Lawson|https://www.brucelawson.co.uk/|Web 标准、可访问性|Web 标准的直率布道者|
+A|en|个人|frontend|Surma|https://surma.dev/|Web、WebGPU、工具链|Google 工程师的硬核 Web 文章|
+A|en|个人|frontend|Mariko Kosaka|https://kosamari.com/|Web、创意编码|创意编码与 Web 技术的轻松讲解|
+A|en|个人|frontend|Una Kravets|https://una.im/|CSS、界面工程|CSS 新特性的热情讲解者|
+A|en|个人|frontend|Jhey Tompkins|https://www.jhey.dev/|CSS、创意编码|CSS 动画与创意编码的玩家|
+A|en|个人|frontend|Bramus Van Damme|https://www.bram.us/|CSS、JavaScript、Chrome|Chrome 团队工程师的技术速递|
+A|en|个人|frontend|Cassie Evans|https://www.cassie.codes/|SVG、动画|SVG 动画的生动教程|
+A|en|个人|frontend|Michelle Barker|https://css-irl.info/|CSS、布局|CSS 实战问题的深入解析|
+A|en|个人|frontend|Temani Afif|https://css-tip.com/|CSS 技巧|CSS 奇技与底层原理的高产作者|
+A|en|个人|frontend|Chris Coyier|https://chriscoyier.net/|前端、CodePen|CSS-Tricks 与 CodePen 创始人的随笔|
+A|en|个人|frontend|Frank Chimero|https://frankchimero.com/|设计、写作|《The Shape of Design》作者|
+A|en|个人|frontend|Emil Kowalski|https://emilkowal.ski/|动画、界面细节|界面动效与细节的教科书级讲解|
+A|en|个人|frontend|Rauno Freiberg|https://rauno.me/|界面工艺、交互|关于交互细节与工艺的短文|
+A|en|个人|frontend|Paco Coursey|https://paco.me/|设计工程、工具|极简而考究的设计工程师|
+A|en|个人|frontend|Tobias Ahlin|https://tobiasahlin.com/|设计、前端|设计与代码结合的教程|
+A|en|个人|frontend|Steve Schoger|https://www.steveschoger.com/|UI 设计|Refactoring UI 作者的设计示例|
+A|en|个人|frontend|Adam Wathan|https://adamwathan.me/|Tailwind、CSS|Tailwind CSS 作者的文章|
+A|en|个人|frontend|Mark Erikson|https://blog.isquaredsoftware.com/|Redux、React|Redux 维护者的深度文章|
+A|en|个人|frontend|James Long|https://jameslong.name/|Firefox、JavaScript|Firefox 工程师的实践日志|
+A|en|个人|frontend|Nicolas Bevacqua|https://ponyfoo.com/|JavaScript、前端|Pony Foo 的前端文章|
+A|en|个人|frontend|David Walsh|https://davidwalsh.name/|JavaScript、前端|Mozilla 工程师的高产技术博客|
+A|en|个人|frontend|Mathias Bynens|https://mathiasbynens.be/|JavaScript、V8|V8 与 Unicode 的硬核笔记|
+A|en|个人|frontend|Anthony Fu|https://antfu.me/|Vue、Vite、开源|Vite 与 Vue 生态核心贡献者|
+A|en|个人|frontend|Guillermo Rauch|https://rauchg.com/|Next.js、前端|Next.js 作者的随笔|
+A|en|个人|frontend|Lee Robinson|https://leerob.com/|Next.js、AI、产品|Vercel 团队的前端与 AI 实践|
+A|en|个人|frontend|Flavio Copes|https://flaviocopes.com/|JavaScript、教程|覆盖面极广的前端教程站|
+A|en|个人|frontend|Tania Rascia|https://www.taniarascia.com/|前端、教程|清晰简洁的前端教程|
+A|en|小团队|frontend|Fonts In Use|https://fontsinuse.com/|字体、排版|真实场景中的字体档案库|
+A|en|个人|frontend|Typewolf|https://www.typewolf.com/|字体、排版|字体搭配与网页字体的参考站|
+A|en|个人|frontend|Thinking With Type|https://thinkingwithtype.com/|排版、教学|排版教学的经典配套站|
+A|en|个人|frontend|Luke Wroblewski|https://www.lukew.com/|表单设计、移动优先|表单与移动设计的权威文章|
+A|en|个人|frontend|Don Norman (jnd.org)|https://jnd.org/|设计、认知|《设计心理学》作者的文章|
+A|en|个人|frontend|Julie Zhuo|https://juliezhuo.com/|产品设计、管理|Facebook 前设计 VP 的产品与设计文章|
+A|en|个人|frontend|Sarah Drasner|https://www.sarahdrasnerdesign.com/|SVG、动画、Vue|SVG 动画与前端体验的代表作者|
+A|en|小团队|frontend|A List Apart|https://alistapart.com/|Web 标准、设计|Web 标准运动的经典刊物|已停更
+A|en|公司团队|frontend|Chrome for Developers|https://developer.chrome.com/blog|浏览器、Web API|Chrome 团队的 Web 平台更新与深度文章|
+A|en|公司团队|frontend|Mozilla Hacks|https://hacks.mozilla.org/|Firefox、Web 平台|Mozilla 工程师的技术文章|
+A|en|公司团队|frontend|WebKit Blog|https://webkit.org/blog/|Safari、Web 引擎|WebKit 团队的引擎更新说明|
+A|en|公司团队|frontend|V8 Blog|https://v8.dev/blog|JavaScript 引擎|V8 团队的引擎优化解析|
+A|en|小团队|frontend|HTTP Archive|https://httparchive.org/reports/state-of-the-web|Web 生态、数据|年度 Web 状态报告的数据来源|
+A|en|个人|frontend|Sacha Greif / State of JS|https://stateofjs.com/|前端生态、调查|年度前端生态调查|
+B|en|个人|frontend|Jason Miller|https://jasonformat.com/|Preact、性能|Preact 作者的短小精悍文章|
+B|en|个人|frontend|Wes Bos|https://wesbos.com/|JavaScript、CSS|最受欢迎的 Web 课程作者之一|
+B|en|个人|frontend|Thomas Steiner|https://tomayac.com/|Web、项目 Fugu|Google 工程师的 Web API 笔记|
+# 前端、设计与交互（中文）
+S|zh|个人|frontend|张鑫旭的博客|https://www.zhangxinxu.com/|CSS、前端|中文 CSS 文章的代表站点|
+A|zh|个人|frontend|小胡子哥 Barret Lee|https://www.barretlee.com/|前端、工程|前端与工程化的长期中文博客|
+A|zh|个人|frontend|冴羽的博客|https://mqyqingfeng.github.io/|JavaScript 深入|JavaScript 深入系列教程的作者|
+A|zh|个人|frontend|大漠 W3Cplus|https://www.w3cplus.com/|CSS、前端|CSS 布局与新特性的中文教程|
+A|zh|媒体|frontend|优设|https://www.uisdc.com/|UI 设计、教程|中文设计师最常逛的设计站|
+A|zh|小团队|frontend|The Type|https://www.thetype.com/|字体、排版、数字文化|关于字体与数字文化的中文独立刊物|
+B|zh|个人|frontend|罗磊的独立博客|https://www.luolei.org/|前端、独立博客|前端开发者的独立博客|
+B|zh|社区|frontend|站酷|https://www.zcool.com.cn/|设计、作品|中文设计作品与原创社区|
+B|zh|社区|frontend|UI 中国|https://www.ui.cn/|UI 设计|中文 UI 设计师社区|

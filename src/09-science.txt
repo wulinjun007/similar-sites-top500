@@ -1,0 +1,56 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 数学、科学与数据可视化
+S|en|个人|science|3Blue1Brown|https://www.3blue1brown.com/|数学、可视化、视频|把数学讲出直觉的动画课程|
+S|en|个人|science|Bret Victor|https://worrydream.com/|可探索的解释、界面|Inventing on Principle，可探索解释的思想源头|
+S|en|个人|science|Nicky Case|https://ncase.me/|可探索的解释、游戏|把复杂系统做成可玩的小网页|
+S|en|小团队|science|The Pudding|https://pudding.cool/|数据叙事、视觉随笔|用网页讲文化现象的视觉随笔|
+S|en|个人|science|Wait But Why|https://waitbutwhy.com/|长文、科普、思考|用火柴人画长文的传奇博客|
+S|en|个人|science|Scott Aaronson|https://scottaaronson.blog/|量子计算、复杂度|量子计算最有影响力的个人博客|
+S|en|个人|science|Terence Tao|https://terrytao.wordpress.com/|数学|菲尔兹奖得主的数学博客|
+S|en|小团队|science|Quanta Magazine|https://www.quantamagazine.org/|科学、数学、科普|科学与数学报道的最高水准|
+S|en|媒体|science|Aeon|https://aeon.co/|哲学、科学、思想|长篇思想随笔的顶级刊物|
+S|en|小团队|science|Our World in Data|https://ourworldindata.org/|数据、全球问题|把全球重大问题的数据做成可交互图表|
+S|en|小团队|science|Works in Progress|https://worksinprogress.co/|进步、经济、科技|关于进步何以发生的图文研究|
+S|en|小团队|science|From Data to Viz|https://www.data-to-viz.com/|数据可视化、选图|按数据类型选择图表的决策指南|
+S|zh|个人|science|卢昌海|https://www.changhai.org/|物理、数学、科普|中文里最优雅的物理与数学随笔|
+A|en|小团队|science|Mathigon|https://mathigon.org/|数学、交互课程|交互式数学课程与图形计算器|
+A|en|个人|science|BetterExplained|https://betterexplained.com/|数学直觉|把数学讲出直觉的文章库|
+A|en|个人|science|Math3ma|https://www.math3ma.com/|数学、范畴论|把抽象数学讲得美的个人博客|
+A|en|社区|science|Explorable Explanations|https://explorabl.es/|可探索的解释|可探索解释的作品目录|
+A|en|个人|science|FlowingData|https://flowingdata.com/|数据可视化、R|Nathan Yau 的数据可视化博客|
+A|en|个人|science|Information is Beautiful|https://informationisbeautiful.net/|信息图|大卫·麦克坎德莱斯的信息图|
+A|en|小团队|science|Storytelling with Data|https://www.storytellingwithdata.com/|数据沟通|让图表讲清楚事情的方法论|
+A|en|个人|science|Mike Bostock|https://bost.ocks.org/mike/|D3、数据可视化|D3 作者的文章与可探索解释|
+A|en|小团队|science|D3 Graph Gallery|https://d3-graph-gallery.com/|D3、图表代码|按图表类型索引的 D3 示例库|
+A|en|小团队|science|Python Graph Gallery|https://python-graph-gallery.com/|Python、图表|按图表类型索引的 Python 示例库|
+A|en|小团队|science|R Graph Gallery|https://r-graph-gallery.com/|R、图表|按图表类型索引的 R 示例库|
+A|en|小团队|science|Datawrapper Blog|https://www.datawrapper.de/blog|数据可视化|数据可视化团队的经验文章|
+A|en|个人|science|Tim Gowers|https://gowers.wordpress.com/|数学|菲尔兹奖得主的数学博客|
+A|en|个人|science|Gil Kalai|https://gilkalai.wordpress.com/|数学、组合学|数学家的研究动态与公开讨论|
+A|en|个人|science|John Baez (Azimuth)|https://johncarlosbaez.wordpress.com/|数学、物理、气候|数学物理学家关于科学与复杂系统的博客|
+A|en|个人|science|Sean Carroll|https://preposterousuniverse.com/blog/|物理、宇宙学、哲学|理论物理学家的科普与哲学博客|
+A|en|个人|science|Derek Lowe (In the Pipeline)|https://www.science.org/blogs/pipeline|药物化学、制药|药物化学行业最有名的博客|
+A|en|个人|science|Evan Miller|https://www.evanmiller.org/|统计、实验方法|如何不被统计骗到的方法论名文|
+A|en|媒体|science|Nautilus|https://nautil.us/|科学、文化|把科学与文化连起来的科普杂志|
+A|en|小团队|science|Gapminder|https://www.gapminder.org/|数据、事实认知|汉斯·罗斯林留下的事实认知工具|
+A|en|媒体|science|Knowable Magazine|https://www.knowablemagazine.org/|科学解读|把年度综述讲给大众听的科普杂志|
+A|en|媒体|science|The Conversation|https://theconversation.com/us|学术解读|学者撰写的新闻解读，多语言版本|
+A|zh|社区|science|统计之都|https://cosx.org/|统计、数据科学|中文统计与数据科学社区|
+A|zh|个人|science|Matrix67|https://matrix67.com/blog/|数学、趣味|中文数学趣味博客的经典|低频更新
+B|en|个人|science|Eagereyes|https://eagereyes.org/|数据可视化|Robert Kosara 的可视化评论|
+B|en|个人|science|The Functional Art|https://www.thefunctionalart.com/|信息图、新闻图表|Alberto Cairo 的可视化评论|
+B|en|个人|science|Elijah Meeks|https://elijahmeeks.com/|数据可视化|数据可视化与数据科学写作|
+B|en|个人|science|Jason Davies|https://www.jasondavies.com/|数据可视化|可视化算法与实现|
+B|en|小团队|science|Polygraph|https://polygraph.cool/|数据叙事|关于电影与音乐的数据叙事|
+B|en|个人|science|Sabine Hossenfelder|https://backreaction.blogspot.com/|物理、科学批评|物理学家的科普与批评|
+B|en|个人|science|Peter Woit|https://www.math.columbia.edu/~woit/wordpress/|数学、物理批评|Not Even Wrong 博客|
+B|en|个人|science|Math with Bad Drawings|https://mathwithbaddrawings.com/|数学、幽默|用火柴人讲数学|
+B|en|小团队|science|Setosa|https://setosa.io/|可探索的解释|数据与概念的可视化解释|
+B|en|媒体|science|JSTOR Daily|https://daily.jstor.org/|学术解读|把学术研究讲成新闻的科普站|
+B|en|小团队|science|Data Viz Project|https://datavizproject.com/|图表目录|按功能索引的图表目录|
+B|en|小团队|science|Atlas Obscura|https://www.atlasobscura.com/|地理、奇观|世界冷门奇观的众包百科|
+B|en|小团队|science|The Public Domain Review|https://publicdomainreview.org/|公共领域、文物|公共领域艺术品的深度图文随笔|
+B|en|个人|science|xkcd|https://xkcd.com/|漫画、科学|兰道尔·门罗的极客漫画|
+B|zh|小团队|science|果壳|https://www.guokr.com/|科普|中文泛科学趣闻网站|
+B|zh|小团队|science|环球科学|https://www.huanqiukexue.com/|科普|《科学美国人》中文版|
+B|zh|小团队|science|科学松鼠会|https://songshuhui.net/|科普|中文科学写作者的社群|已停更

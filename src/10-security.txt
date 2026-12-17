@@ -1,0 +1,26 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 安全、密码学与系统底层
+S|en|个人|security|Schneier on Security|https://www.schneier.com/|安全、隐私、密码学|安全领域最有影响力的个人博客|
+S|en|个人|security|Krebs on Security|https://krebsonsecurity.com/|网络安全、调查报道|网络安全调查报道的标杆|
+S|en|个人|security|Troy Hunt|https://www.troyhunt.com/|安全、Have I Been Pwned|Have I Been Pwned 作者的安全博客|
+S|en|个人|security|Matthew Green|https://blog.cryptographyengineering.com/|密码学、隐私|约翰霍普金斯密码学家的加密与隐私评述|
+S|en|公司团队|security|Google Project Zero|https://projectzero.google/|漏洞研究|Google 漏洞研究团队的技术文章|
+S|en|公司团队|security|PortSwigger Research|https://portswigger.net/research|Web 安全、研究|Burp 团队高质量的 Web 安全研究|
+S|de|个人|security|kuketz-blog|https://www.kuketz-blog.de/|隐私、安全|德语圈最严谨的隐私与安全博客|
+S|de|个人|security|fefe's blog|https://blog.fefe.de/|安全、隐私、德语|德语圈最有名的安全与网络政策博客|
+A|en|个人|security|LiveOverflow|https://liveoverflow.com/|二进制安全、视频|把二进制安全讲得像侦探剧|
+A|en|个人|security|Soatok's Blog|https://soatok.blog/|密码学、实现安全|年轻密码学实现者的犀利长文|
+A|en|个人|security|Didier Stevens|https://blog.didierstevens.com/|恶意软件分析|Windows 恶意软件分析的实用笔记|
+A|en|公司团队|security|Talos Intelligence|https://blog.talosintelligence.com/|威胁研究|Cisco 威胁研究团队的深度报告|
+A|en|公司团队|security|Securelist (Kaspersky)|https://securelist.com/|威胁研究、APT|APT 与恶意代码研究的经典来源|
+A|zh|媒体|security|安全客|https://www.anquanke.com/|安全资讯、技术|中文安全资讯与技术文章站|
+A|zh|媒体|security|FreeBuf|https://www.freebuf.com/|安全资讯、技术|中文网络安全行业媒体|
+A|ja|个人|security|徳丸浩の日記|https://blog.tokumaru.org/|Web 安全、日语|日本 Web 安全领域最有影响力的技术博客|
+B|en|个人|security|Graham Cluley|https://grahamcluley.com/|安全新闻|安全新闻的轻松播报|
+B|en|个人|security|Errata Security|https://blog.erratasec.com/|漏洞研究、扫描|Robert Graham 的直率安全评论|
+B|en|个人|security|Nadim Kobeissi|https://nadim.computer/|密码学、安全工程|密码学协议设计者的随笔|
+B|en|个人|security|Adam Shostack|https://adam.shostack.org/|威胁建模|威胁建模的权威作者|
+B|en|小团队|security|SANS Internet Storm Center|https://isc.sans.edu/|威胁监控|每日安全事件速报|
+B|en|公司团队|security|Malwarebytes Labs|https://www.malwarebytes.com/blog|恶意软件|恶意软件分析与报告|
+B|en|个人|security|MalwareTech|https://www.malwaretech.com/|恶意软件、WannaCry|WannaCry 的刹车人写的技术博客|
+B|zh|媒体|security|安全内参|https://www.secrss.com/|安全资讯|中文安全行业资讯|

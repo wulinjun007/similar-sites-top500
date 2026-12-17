@@ -1,0 +1,79 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 软件工程与编程（英文，个人为主）
+S|en|个人|eng-en|The Pragmatic Engineer|https://blog.pragmaticengineer.com/|软件工程、职业、行业|订阅量最大的软件工程通讯，工程实践与行业剖析并重|
+S|en|个人|eng-en|Martin Fowler|https://martinfowler.com/|架构、重构、持续交付|企业软件架构领域最重要的个人站点，Bliki 皆是经典|
+S|en|个人|eng-en|Dan Luu|https://danluu.com/|系统、性能、社会技术|更新不勤但篇篇扎实，考据详尽|
+S|en|个人|eng-en|Julia Evans|https://jvns.ca/|调试、网络、系统基础|用漫画与 zine 把系统知识讲得亲切透彻|
+S|en|个人|eng-en|Mitchell Hashimoto|https://mitchellh.com/|终端、编译器、系统|Ghostty 作者的深度工程记录|
+S|en|个人|eng-en|Armin Ronacher|https://lucumr.pocoo.org/|Python、Rust、AI Agent|Flask 作者，工程思考犀利|
+S|en|个人|eng-en|Sean Goedecke|https://www.seangoedecke.com/|软件工程、协作、写作|关于复杂度、协作与职业的清醒短文|
+S|en|个人|eng-en|Patrick McKenzie|https://www.kalzumeus.com/|商业、工程、职业|把软件、定价与谈判讲得极透的个人博客|
+S|en|个人|eng-en|rachelbythebay|https://rachelbythebay.com/w/|系统、工程判断|匿名工程师的犀利技术杂文|
+S|en|个人|eng-en|Raymond Chen (The Old New Thing)|https://devblogs.microsoft.com/oldnewthing/|Windows、历史、底层|写了三十年的 Windows 内部故事|
+S|en|个人|eng-en|fasterthanli.me|https://fasterthanli.me/|Rust、系统编程|极长但极清晰的 Rust 深潜|
+S|en|个人|eng-en|Aphyr (Kyle Kingsbury)|https://aphyr.com/|分布式系统、一致性|Jepsen 系列测试与技术写作都自成一家|
+S|en|个人|eng-en|Marc Brooker|https://brooker.co.za/blog/|分布式系统、AWS|AWS 杰出工程师的工程思考|
+S|en|个人|eng-en|The Morning Paper (Adrian Colyer)|https://blog.acolyer.org/|论文导读|每天一篇计算机论文导读的传奇存档|已停更
+S|en|个人|eng-en|Brendan Gregg|https://www.brendangregg.com/|性能分析、eBPF|Linux 性能分析最系统的个人站点|
+S|en|个人|eng-en|Daniel Stenberg|https://daniel.haxx.se/|curl、网络协议|curl 作者的项目日志与协议讲解|
+S|en|个人|eng-en|Russ Cox|https://research.swtch.com/|Go、软件供应链|Go 前技术负责人的深度长文|
+S|en|个人|eng-en|Dave Cheney|https://dave.cheney.net/|Go 性能与设计|Go 社区最有影响力的工程写作之一|
+S|en|个人|eng-en|Casey Muratori|https://caseymuratori.com/|性能、工程哲学|观点鲜明的性能与工程哲学|
+S|en|个人|eng-en|Fabien Sanglard|https://fabiensanglard.net/|游戏引擎、图形、逆向|逐行拆解经典游戏引擎代码|
+S|en|个人|eng-en|Eli Bendersky|https://eli.thegreenplace.net/|编译器、Go、Python|主题跨度大但篇篇扎实的工程博客|
+S|en|个人|eng-en|Josh Haberman|https://blog.reverberate.org/|编译器、序列化|upb 与 Protobuf 作者的硬核长文|
+S|en|个人|eng-en|Ned Batchelder|https://nedbatchelder.com/blog/|Python、测试|Coverage.py 作者，Python 社区常青树|
+S|en|个人|eng-en|Brett Cannon|https://snarky.ca/|Python 核心|Python 核心开发者关于语言与打包的长文|
+S|en|个人|eng-en|Hynek Schlawack|https://hynek.me/|Python、打包、安全|Python 打包与安全的权威声音|
+S|en|个人|eng-en|Itamar Turner-Trauring|https://pythonspeed.com/|Python 性能|把 Python 性能问题讲成可操作步骤|
+S|en|个人|eng-en|Peter Norvig|https://www.norvig.com/|AI、Python、教育|经典教程与随笔的宝库|
+S|en|个人|eng-en|Luca Palmieri|https://www.lpalmieri.com/|Rust、后端|《Zero to Production in Rust》作者|
+S|en|个人|eng-en|Hillel Wayne|https://www.hillelwayne.com/|形式化方法、软件工程|把形式化方法讲得好玩的 Putanumonit|
+S|en|个人|eng-en|Drew DeVault|https://drewdevault.com/|系统编程、开源|Sourcehut 作者，开源与系统编程的直率写作|
+A|en|个人|eng-en|Joel on Software|https://www.joelonsoftware.com/|软件管理、创业|Stack Overflow 创始人的经典文集|低频更新
+A|en|个人|eng-en|Xe Iaso|https://xeiaso.net/|系统、AI、Nix|写作坦率，技术与生活并重|
+A|en|个人|eng-en|Charity Majors|https://charity.wtf/|DevOps、可观测性|观点泼辣的运维与工程文化写作|
+A|en|个人|eng-en|Tanya Reilly|https://www.noidea.dog/|SRE、工程领导|《The Staff Engineer's Path》作者|
+A|en|个人|eng-en|Liz Fong-Jones|https://lizthegrey.com/|SRE、可观测性|SRE 与可观测性的长期实践者|
+A|en|个人|eng-en|Sam Newman|https://samnewman.io/|微服务、架构|《Building Microservices》作者|
+A|en|个人|eng-en|Martin Kleppmann|https://ept.github.io/|分布式系统、CRDT|《DDIA》作者的文章与讲义|
+A|en|个人|eng-en|Filippo Valsorda|https://words.filippo.io/|密码学、Go|Go 密码学维护者，age 作者|
+A|en|个人|eng-en|matklad|https://matklad.github.io/|Rust、编译器、开发工具|rust-analyzer 作者|
+A|en|个人|eng-en|Baby Steps (Niko Matsakis)|https://smallcultfollowing.com/babysteps/|Rust 语言设计|Rust 语言团队负责人的设计笔记|
+A|en|个人|eng-en|without boats|https://without.boats/|Rust、类型系统|Rust 语言贡献者的深度长文|
+A|en|个人|eng-en|Graydon Hoare|https://graydon2.dreamwidth.org/|语言设计、系统|Rust 最初作者的博学杂文|
+A|en|社区|eng-en|This Week in Rust|https://this-week-in-rust.org/|Rust 周报|Rust 社区每周精选|
+A|en|个人|eng-en|Andrew Kelley|https://andrewkelley.me/|Zig、编译器|Zig 作者的项目日志|
+A|en|个人|eng-en|Chris Wellons|https://nullprogram.com/|C、底层编程|纯 C 的高质量技巧与洞察|
+A|en|个人|eng-en|Jeff Preshing|https://preshing.com/|C++、并发|并发与内存模型的经典讲解|
+A|en|个人|eng-en|Bruce Dawson|https://randomascii.wordpress.com/|性能、调试|微软工程师的底层调试笔记|
+A|en|个人|eng-en|Matt Godbolt|https://xania.org/|编译器、工具|Compiler Explorer 作者|
+A|en|个人|eng-en|Aleksey Shipilëv|https://shipilev.net/|JVM 性能、并发|JVM 性能与并发的权威实验笔记|
+A|en|个人|eng-en|Nitsan Wakart|https://psy-lob-saw.blogspot.com/|JVM 性能|JIT 与延迟的硬核分析|
+A|en|个人|eng-en|Martin Thompson|https://mechanical-sympathy.blogspot.com/|低延迟、并发|Mechanical Sympathy 博客|
+A|en|个人|eng-en|Vlad Mihalcea|https://vladmihalcea.com/|Java、Hibernate、JPA|Java 持久化最系统的个人博客|
+A|en|个人|eng-en|Thorben Janssen|https://thorben-janssen.com/|Java、JPA|Java 持久化与 Hibernate 的实战教程|
+A|en|小团队|eng-en|Baeldung|https://www.baeldung.com/|Java、Spring|Java 与 Spring 教程最全的站点之一|
+A|en|小团队|eng-en|Go Blog|https://go.dev/blog|Go 语言|Go 官方博客，设计说明与深度教程|
+A|en|个人|eng-en|Kent Beck|https://newsletter.kentbeck.com/|TDD、设计|Tidy First 与 TDD 的作者近作|
+A|en|个人|eng-en|Jessica Kerr|https://jessitron.com/|系统思维、函数式|把复杂系统讲得生动的工程写作者|
+A|en|个人|eng-en|Avdi Grimm|https://avdi.codes/|Ruby|Ruby 社区的稳健声音|
+A|en|个人|eng-en|Pat Shaughnessy|https://patshaughnessy.net/|Ruby 内部实现|拆解 Ruby 内部实现的系列文章|
+A|en|个人|eng-en|Aaron Patterson|https://tenderlovemaking.com/|Ruby、Rails、性能|Rails 与 Ruby 核心成员的幽默长文|
+A|en|个人|eng-en|Jake VanderPlas|https://jakevdp.github.io/|Python 数据科学|《Python Data Science Handbook》作者|
+A|en|个人|eng-en|Matt Rocklin|https://matthewrocklin.com/|Dask、并行计算|Dask 作者的工程笔记|
+A|en|个人|eng-en|Trey Hunner|https://treyhunner.com/|Python 教学|Python 教学清晰周到的团队博客|
+A|en|个人|eng-en|Will Larson|https://lethain.com/|工程领导、职业|《Staff Engineer》《An Elegant Puzzle》作者|
+A|en|个人|eng-en|Rands in Repose|https://randsinrepose.com/|工程管理、产品|Michael Lopp 写了二十年的管理与人性|
+A|en|个人|eng-en|Lara Hogan|https://larahogan.me/|工程管理、演讲|管理与人际技能的实用手册|
+A|en|小团队|eng-en|Real Python|https://realpython.com/|Python 教程|Python 教程质量最高的站点之一|
+B|en|个人|eng-en|Coding Horror|https://blog.codinghorror.com/|编程文化|Jeff Atwood 的经典博客|低频更新
+B|en|个人|eng-en|Jess Frazelle|https://jessfraz.com/|容器、系统|容器与系统编程的实战笔记|
+B|en|个人|eng-en|Petri Kainulainen|https://www.petrikainulainen.net/|Java、Spring、测试|Spring 与测试的稳定教程输出|
+B|en|个人|eng-en|Sandi Metz|https://sandimetz.com/|Ruby、面向对象|面向对象设计的经典讲者|
+B|en|个人|eng-en|Daniel Terhorst-North|https://dannorth.net/|BDD、软件设计|BDD 提出者的文章|
+B|en|个人|eng-en|Gojko Adzic|https://gojko.net/|测试、规格|《Specification by Example》作者|
+B|en|个人|eng-en|Dan Bader|https://dbader.org/|Python|Python 进阶技巧的清晰讲解|
+B|en|个人|eng-en|Mouse vs Python|https://blog.pythonlibrary.org/|Python|十几年持续更新的 Python 评论与教程|
+B|en|个人|eng-en|Kenneth Reitz|https://kennethreitz.org/|Python|requests 作者的个人站|低频更新
+B|en|小团队|eng-en|Ardan Labs|https://www.ardanlabs.com/blog/|Go、性能|Go 深度教程与性能分析|

@@ -1,0 +1,59 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 精选导读、通讯与科技媒体
+S|en|个人|curation|Kottke.org|https://kottke.org/|链接博客、设计、文化|持续二十多年的链接博客鼻祖|
+S|en|个人|curation|The Browser|https://thebrowser.com/|每日五篇精选|每天只推荐五篇好文章的付费通讯|
+S|en|个人|curation|Dense Discovery|https://www.densediscovery.com/|科技、设计、伦理|Kai Brach 每周一封的克制精选|
+S|en|个人|curation|Not Boring|https://www.notboring.co/|科技、商业|Packy McCormick 的深度商业科技通讯|
+S|en|个人|curation|The Diff|https://www.thediff.co/|科技、金融|Byrne Hobart 每日一篇的科技与金融分析|
+S|en|社区|curation|Hacker News|https://news.ycombinator.com/|技术社区|技术圈最重要的链接与讨论社区|
+S|en|个人|curation|Daring Fireball|https://daringfireball.net/|Apple、科技|John Gruber 写了二十年的 Apple 评论|
+S|en|个人|curation|Platformer|https://www.platformer.news/|科技、平台|Casey Newton 的科技新闻通讯|
+S|en|媒体|curation|MIT Technology Review|https://www.technologyreview.com/|科技、深度报道|麻省理工旗下科技媒体的深度报道|
+S|en|小团队|curation|ACM Queue|https://queue.acm.org/|软件工程、实践|ACM 面向实践者的软件工程刊物|
+S|en|媒体|curation|LWN.net|https://lwn.net/|Linux、内核、安全|内核与自由软件新闻最可靠的报道来源|
+S|zh|媒体|curation|少数派|https://sspai.com/|效率、工具、数字生活|中文效率工具与数字生活的头部媒体|
+A|en|个人|curation|Recomendo|https://www.recomendo.com/|推荐、工具|Kevin Kelly 等人每周六条推荐|
+A|en|个人|curation|Kevin Kelly|https://kk.org/|科技、长期主义|《失控》作者的随笔与推荐|
+A|en|个人|curation|Nextdraft|https://nextdraft.com/|每日新闻精选|Dave Pell 每天筛选的新闻|
+A|en|小团队|curation|Arts & Letters Daily|https://www.aldaily.com/|人文、思想|每天更新的人文思想链接|
+A|en|小团队|curation|Open Culture|https://www.openculture.com/|公开课、文化资源|免费的公开课与文化资源精选|
+A|en|社区|curation|Lobsters|https://lobste.rs/|技术社区|邀请制的技术链接社区，讨论质量高|
+A|en|媒体|curation|InfoQ|https://www.infoq.com/|软件架构、敏捷|面向架构师的软件技术媒体|
+A|en|个人|curation|Six Colors|https://sixcolors.com/|Apple|Jason Snell 的 Apple 深度评论|
+A|en|个人|curation|MacStories|https://www.macstories.net/|Apple、效率|Federico Viticci 的 Apple 与工作流|
+A|en|小团队|curation|TidBITS|https://tidbits.com/|Apple|Apple 领域最早的电子刊物之一|
+A|en|个人|curation|Pointer|https://www.pointer.io/|工程、阅读清单|每周精选的软件工程阅读清单|
+A|en|小团队|curation|JavaScript Weekly|https://javascriptweekly.com/|JavaScript|JavaScript 每周精选|
+A|en|小团队|curation|PyCoder's Weekly|https://pycoders.com/|Python|Python 每周精选|
+A|en|小团队|curation|Postgres Weekly|https://postgresweekly.com/|PostgreSQL|PostgreSQL 每周精选|
+A|en|个人|curation|The Sunday Long Read|https://sundaylongread.com/|长文精选|每周最佳长文精选|
+A|en|个人|curation|Why Is This Interesting?|https://whyisthisinteresting.substack.com/|每日一则|每天讲一件值得注意的事|
+A|en|小团队|curation|Changelog|https://changelog.com/|开源、播客|开源软件开发者的媒体与播客|
+A|en|社区|curation|Product Hunt|https://www.producthunt.com/|新产品|每天发现新产品的社区|
+A|zh|社区|curation|HelloGitHub|https://hellogithub.com/|开源、项目推荐|按主题推荐有趣开源项目的中文站|
+A|zh|媒体|curation|机器之心|https://www.jiqizhixin.com/|AI 资讯、论文|中文 AI 资讯与论文解读的头部媒体|
+A|zh|媒体|curation|量子位|https://www.qbitai.com/|AI 资讯|中文 AI 产业资讯的头部媒体|
+A|zh|媒体|curation|InfoQ 中文站|https://www.infoq.cn/|软件架构、研发|中文软件研发领域的深度媒体|
+A|zh|个人|curation|小众软件|https://www.appinn.com/|软件、效率|十余年持续更新的软件推荐站|
+A|zh|小团队|curation|掘金翻译计划|https://github.com/xitu/gold-miner|翻译、技术文章|协作翻译英文技术文章的开源计划|
+A|zh|个人|curation|湾区日报|https://wanqu.org/|硅谷、创业|每天推荐硅谷好文章的中文日报|已停更
+B|en|小团队|curation|Frontend Focus|https://frontendfocus.com/|前端|前端每周精选|
+B|en|小团队|curation|Node Weekly|https://nodeweekly.com/|Node.js|Node.js 每周精选|
+B|en|小团队|curation|React Status|https://react.statuscode.com/|React|React 每周精选|
+B|en|小团队|curation|DB Weekly|https://dbweekly.com/|数据库|数据库每周精选|
+B|en|小团队|curation|Ruby Weekly|https://rubyweekly.com/|Ruby|Ruby 每周精选|
+B|en|小团队|curation|Golang Weekly|https://golangweekly.com/|Go|Go 每周精选|
+B|en|个人|curation|Longreads|https://longreads.com/|长文|长篇非虚构作品精选|
+B|en|小团队|curation|Software Lead Weekly|https://softwareleadweekly.com/|工程管理|工程管理者每周阅读清单|
+B|en|小团队|curation|TLDR Newsletter|https://tldr.tech/|科技快讯|每日科技快讯|
+B|en|媒体|curation|The Register|https://www.theregister.com/|科技新闻|带讽刺的科技新闻，底层报道扎实|
+B|en|媒体|curation|The New Stack|https://thenewstack.io/|云原生|云原生与基础设施的技术媒体|
+B|en|媒体|curation|Ars Technica|https://arstechnica.com/|科技、硬件|老牌深度科技媒体|
+B|en|媒体|curation|Communications of the ACM|https://cacm.acm.org/|计算机、研究|ACM 的旗舰刊物|
+B|en|小团队|curation|Logic Magazine|https://logicmag.io/|科技与社会|关于科技与社会的独立杂志|
+B|en|社区|curation|Futurepedia|https://www.futurepedia.io/|AI 工具导航|AI 工具目录|
+B|en|社区|curation|There's An AI For That|https://theresanaiforthat.com/|AI 工具导航|按任务检索 AI 工具的目录|
+B|zh|小团队|curation|利器|https://liqi.io/|工具、访谈|创作者工具与工作方式的访谈|已停更
+B|zh|社区|curation|Solidot|https://www.solidot.org/|科技新闻|中文科技新闻社区|
+B|zh|社区|curation|V2EX|https://www.v2ex.com/|技术社区|中文程序员最活跃的讨论社区|
+B|zh|社区|curation|TesterHome|https://testerhome.com/|软件测试|中文软件测试者社区|

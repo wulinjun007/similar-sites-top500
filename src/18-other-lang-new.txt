@@ -1,0 +1,54 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 非英语站点补充（来源：各语种搜索与博客清单页，逐站取回首页后收录）
+A|ja|个人|other-lang|Web Scratch|https://efcl.info/|textlint、React/Vite、AI 辅助开发|azu 的个人技术博客，持续记录开源工具开发与 AI 辅助工程实践|
+A|ja|个人|other-lang|t-wadaのブログ|https://t-wada.hatenablog.jp/|TDD、自动化测试、Claude Code|围绕 TDD 与自动化测试持续写作的个人博客，近期有 Claude Code 与 TDD 结合的实战|
+A|ja|小团队|other-lang|JavaScript Primer|https://jsprimer.net/|JavaScript、入门书、开源|日语开源 JavaScript 入门知识库，仍在持续更新|
+B|ja|个人|other-lang|渋谷駅前で働くデータサイエンティストのブログ|https://tjo.hatenablog.com/|数据科学、生成式 AI、智能体|数据科学家的个人博客，连续评析生成式 AI 与智能体的真实能力|
+B|ja|个人|other-lang|ゆーすけべー日記|https://yusukebe.com/|AI、前端、Web 开发|个人开发日志，近期文章涉及 AI 与前端|
+B|ja|个人|other-lang|$shibayu36->blog;|https://blog.shibayu36.org/|软件工程、技术书、Go|LayerX 软件工程师的个人博客，围绕工程实践与阅读|
+B|ja|个人|other-lang|ももいろテクノロジー|https://inaz2.hatenablog.com/|安全、CTF、密码学|以 CTF writeup 与算法为主的个人安全博客|更新较少
+B|ja|个人|other-lang|@znz blog|https://blog.n-z.jp/|Ruby、Debian、安全|以 Ruby 工具链与 Debian 系统问题为主的技术备忘|
+B|ja|个人|other-lang|詩と創作・思索のひろば|https://motemen.hatenablog.com/|Claude Code、Kaggle、Go、硬件|个人博客，近期集中记录 Claude Code、Kaggle 竞赛与硬件实验|
+B|ja|个人|other-lang|azukiazusaのテックブログ2|https://azukiazusa.dev/|Web 开发、前端、周刊|每周更新的前端开发个人博客|
+A|ko|个人|other-lang|기억보단 기록을|https://jojoldu.tistory.com/|Spring Boot、AWS、数据库|围绕应用实现与设计的韩语个人博客，附 IntelliJ 与 Spring Boot 指南|
+B|ko|个人|other-lang|Jbee.io|https://jbee.io/|Web 开发、开发文化、AI|以 Web 与开发者自身思考为主的韩语个人博客|
+B|ko|个人|other-lang|재그지그의 개발 블로그|https://wormwlrm.github.io/|Web 前端、职业成长|以 Web 前端为主、兼谈求职与成长的韩语个人技术博客|
+B|ko|个人|other-lang|김태호|https://taeho.io/|AI、数据、团队管理|创业兼工程背景作者关于 AI 如何改变工作方式的长文|
+B|ko|个人|other-lang|K리그 프로그래머|https://jeho.page/|独立开发、App、AI|独立开发者记录做产品与用 AI 的真实经验|
+B|ko|个人|other-lang|ZeroCho Blog|https://www.zerocho.com/|AI 智能体、Web 开发|以 AI 智能体、开发自动化和 Web 实务为主题的韩语个人博客|
+B|ko|个人|other-lang|개발은 차갑다|https://haward.tistory.com/|学习笔记|以边学边整理为主的韩语个人博客|
+A|de|小团队|security|zerforschung|https://zerforschung.org/|逆向工程、数据泄露|德语安全研究团队的原创逆向与数据泄露披露|
+A|de|媒体|other-lang|netzpolitik.org|https://netzpolitik.org/|数字权利、隐私、监控|定位为“数字自由权利媒体”的德语站点，每日多篇原创报道|
+B|de|个人|other-lang|Miss Booleana|https://miss-booleana.de/|IT、网络文化、AI|德国开发者每月一篇的 Netzgeflüster 专栏，评述 IT 与网络研究动态|
+B|de|个人|other-lang|Leitmedium|https://www.leitmedium.de/|媒体史、开源、网络政策|以媒体史视角评论开源与云服务等技术议题的个人博客|
+B|de|个人|other-lang|Linux und Ich|https://linuxundich.de/|Linux、Ubuntu、开源|以 Ubuntu 与桌面 Linux 为主的德语个人博客，更新密集|
+B|de|个人|other-lang|Wolfgang Wagner – TYPO3 lernen|https://wwagner.net/|TYPO3、PHP、教程|专注于 TYPO3 教程的德语个人博客，更新频繁|
+B|de|个人|other-lang|Dirk Helbert Blog|https://blog.dirk-helbert.de/|PHP、Laravel、WordPress|德国 PHP 开发者的个人博客，Laravel 与新版 PHP 特性讲解细致|
+B|de|媒体|other-lang|schieb.de|https://www.schieb.de/|AI、数字化、安全、自托管|每日更新的德语数字科技博客，覆盖 AI、安全事件与自托管技巧|
+B|de|媒体|other-lang|entwickler.de Blog|https://entwickler.de/blog/|JavaScript、.NET、PHP、架构|面向软件专业人员的德语技术媒体，原创教程与专题文章为主|
+B|de|小团队|security|mobilsicher.de|https://mobilsicher.de/|隐私、移动安全|专注移动端隐私与安全的德语评测与指南站点|
+A|fr|个人|other-lang|MTU Ninja (Vincent Bernat)|https://vincent.bernat.ch/fr/blog|网络、BGP、DNS、Python|网络工程师的个人博客，BGP、DNS 等协议的深度文章|
+B|fr|个人|other-lang|Pascal Martin|https://blog.pascal-martin.fr/|PHP、DevOps、AWS|资深 PHP/DevOps 工程师的法语博客，兼顾技术与管理反思|
+B|fr|个人|other-lang|Geeek.org|https://www.geeek.org/|Web、安全、AI、自托管|独立运营的法语开发与高科技博客，教程、评测与分析并重|
+B|fr|个人|other-lang|Benoit Gouthière|https://benoit.gouthiere.be/|全栈、Python、Go|自述有 20 年以上经验的全栈工程师博客|
+B|fr|个人|other-lang|Blog de Jérémy DECOOL|https://www.jdecool.fr/blog.html|PHP、Symfony、架构|里昂工程师的法语技术博客，PHP/Symfony 与架构主题|
+B|fr|个人|other-lang|Damyr|https://www.damyr.fr/|DevOps、Cloud、Kubernetes|DevOps 工程师的法语实战博客，云与 Kubernetes 文章细节足|
+B|fr|个人|other-lang|Code Heroes|https://codeheroes.fr/|JavaScript、Node.js、架构、AI|面向实战的法语 JS/Node 博客，有 AI 智能体辅助性能分析的长文|
+B|fr|个人|other-lang|FLOZz' Blog|https://blog.flozz.fr/|Python、JavaScript、安全、自托管|法国开发者个人博客，覆盖加密算法、自建服务器与电子制作|
+B|fr|个人|other-lang|CODE DESIGN fr|https://codedesign.fr/|PHP、Web、学习方法|以“学 Web”为主线的法语 PHP 专家个人博客|
+C|fr|个人|other-lang|Mindsers Blog|https://mindsers.blog/|代码、自由职业、远程办公|面向开发者成长的法语博客，技术与自由职业心得兼顾|
+A|es|个人|security|hackplayers|https://www.hackplayers.com/|安全、Hacking、漏洞|由两位作者维护的西语安全博客，漏洞分析与攻击技术文章密集|
+B|es|个人|security|Flu Project|https://www.flu-project.com/|安全、合规、研究|自 2010 年持续更新的西语安全研究博客|
+B|es|媒体|security|Hispasec Una Al Día|https://unaaldia.hispasec.com/|安全新闻、每日简评|西班牙最大的网络安全新闻日报，以每日原创简评为骨架|
+B|es|个人|other-lang|Victorhck in the free world|https://victorhckinthefreeworld.com/|openSUSE、GNU/Linux、自由软件|专注 openSUSE 与自由软件的西语个人博客|
+B|es|个人|other-lang|Picando Código|https://picandocodigo.net/|编程、游戏、极客文化|以编程、游戏与极客文化为主的西语个人博客|
+C|es|个人|other-lang|Emezeta.COM|https://www.emezeta.com/|技术、互联网、游戏|以独特视角写技术、游戏与互联网趣闻的个人博客|
+A|ru|个人|other-lang|Записки программиста|https://eax.me/|编程、电子、无线电、3D 打印|俄语圈知名的个人技术博客，主题为编程、电子、无线电与 3D 打印|
+A|ru|个人|other-lang|Server Admin|https://serveradmin.ru/|系统管理、Zabbix、Docker|俄语系统管理员作者博客，监控与容器实践讲解具体|
+B|pt|媒体|other-lang|iMasters|https://imasters.com.br/|开发、云、安全、产品|面向开发、产品与设计人群的巴西内容门户，以专栏文章为主|
+C|pt|媒体|other-lang|Pplware|https://pplware.sapo.pt/|科技新闻、评测|葡萄牙语科技媒体，以新闻为主|
+B|it|媒体|other-lang|ItalianCoders|https://italiancoders.it/|C、Go、MQTT|意大利开发者社区博客，有 C/Go、MQTT 等原创技术系列文章|
+B|it|媒体|other-lang|HTML.it|https://www.html.it/|Web 开发、AI 智能体、教程|意大利 Web 开发教程门户，提供指南以及 AI 智能体等文章|
+C|it|媒体|other-lang|Punto Informatico|https://www.punto-informatico.it/|IT、科技新闻|1996 年创办的意大利老牌 IT 媒体，以新闻为主|
+B|nl|媒体|security|Security.NL|https://www.security.nl/|信息安全、隐私|荷兰语安全与隐私新闻站点，每个工作日更新|
+C|nl|媒体|other-lang|AG Connect|https://www.agconnect.nl/|IT、商业、职业|荷兰历史最久的 IT 平台媒体，偏商业与社会视角|

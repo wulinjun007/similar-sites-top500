@@ -1,0 +1,447 @@
+# 复核清单
+
+## 标题与名称不吻合（需人工确认是否换域名/停放/内容变更）
+
+- 科学空间（苏剑林） | https://kexue.fm/ | HTTP 403 | (无标题)
+- 李宏毅 | https://speech.ee.ntu.edu.tw/~hylee/ | HTTP 200 | (无标题)
+- Dan Luu | https://danluu.com/ | HTTP 200 | (无标题)
+- Sean Goedecke | https://www.seangoedecke.com/ | HTTP 200 | All posts
+- Patrick McKenzie | https://www.kalzumeus.com/ | HTTP 200 | Kalzumeus Software
+- Russ Cox | https://research.swtch.com/ | HTTP 200 | research!rsc
+- 阮一峰的网络日志 | https://www.ruanyifeng.com/ | HTTP 200 | 阮一峰的个人网站 - Ruan YiFeng's Personal Website
+- 张鑫旭的博客 | https://www.zhangxinxu.com/ | HTTP 200 | 张鑫旭的个人主页 » 张鑫旭-鑫空间-鑫生活
+- The Browser | https://thebrowser.com/ | HTTP 200 | The Best Writing On The Internet
+- Dense Discovery | https://www.densediscovery.com/ | HTTP 403 | Just a moment...
+- LWN.net | https://lwn.net/ | HTTP 200 | Welcome to LWN.net [LWN.net]
+- Wait But Why | https://waitbutwhy.com/ | HTTP 403 | Checking your browser...
+- Scott Aaronson | https://scottaaronson.blog/ | HTTP 200 | Shtetl-Optimized
+- Matthew Green | https://blog.cryptographyengineering.com/ | HTTP 200 | A Few Thoughts on Cryptographic Engineering – Some random thoughts about crypto. Notes from a course I teach. Pictures of my dachshunds.
+- LessWrong | https://www.lesswrong.com/ | HTTP 429 | Vercel Security Checkpoint
+- Hello 算法 | https://www.hello-algo.com/ | HTTP 429 | Vercel Security Checkpoint
+- Netflix Tech Blog | https://netflixtechblog.com/ | HTTP 403 | Attention Required! | Cloudflare
+- Habr | https://habr.com/ru/ | HTTP 200 | Публикации / Моя лента / Хабр
+- AI Alignment Forum | https://www.alignmentforum.org/ | HTTP 429 | Vercel Security Checkpoint
+- Guangzhengli | https://guangzhengli.com/ | HTTP 200 | Guangzheng Li
+- Dave Cheney | https://dave.cheney.net/ | HTTP 200 | The acme of foolishness
+- Casey Muratori | https://caseymuratori.com/ | HTTP 200 | Home
+- Fabien Sanglard | https://fabiensanglard.net/ | HTTP 200 | Homepage
+- Brett Cannon | https://snarky.ca/ | HTTP 200 | Tall, Snarky Canadian
+- Itamar Turner-Trauring | https://pythonspeed.com/ | HTTP 200 | Write faster Python code, and ship your code faster
+- Xe Iaso | https://xeiaso.net/ | HTTP 200 | 正在确认你是不是机器人！
+- Graydon Hoare | https://graydon2.dreamwidth.org/ | HTTP 403 | Establishing a secure connection ...
+- Go Blog | https://go.dev/blog | HTTP 200 | The Go Blog - The Go Programming Language
+- Will Larson | https://lethain.com/ | HTTP 200 | Irrational Exuberance
+- onevcat（王巍） | https://onevcat.com/ | HTTP 200 | OneV's Den
+- 云风的编程技术博客 | https://www.codingnow.com/ | HTTP 200 | 云风工作室
+- Fenng | https://dbanotes.net/ | HTTP 200 | DBA Notes · 闲思录 - 创业感悟，以及关于互联网的记忆碎片
+- 唐巧的技术博客 | https://www.devtang.com/ | HTTP 200 | 唐巧的博客
+- Draveness | https://draven.co/ | HTTP 200 | 面向信仰编程
+- 鸟窝 | https://colobu.com/ | HTTP 200 | (无标题)
+- 煎鱼的深夜书房 | https://eddycjy.com/ | HTTP remote | 煎鱼
+- Harry Roberts | https://csswizardry.com/ | HTTP 200 | Site-Speed Optimisation – CSS Wizardry
+- Sara Soueidan | https://www.sarasoueidan.com/ | HTTP 200 | Home
+- web.dev | https://web.dev/ | HTTP 200 | web.dev
+- Don Norman (jnd.org) | https://jnd.org/ | HTTP 403 | Checking your browser...
+- DHH | https://world.hey.com/dhh | HTTP 200 | David Heinemeier Hansson
+- 图拉鼎 | https://imtx.me/ | HTTP 200 | I'm TualatriX
+- Farnam Street | https://fs.blog/ | HTTP 200 | Think better. Decide better. Live better.
+- Anne-Laure Le Cunff | https://nesslabs.com/ | HTTP 200 | Ness Labs - Mindful Productivity School for Knowledge Workers
+- Tiago Forte (Forte Labs) | https://fortelabs.com/ | HTTP 403 | Checking your browser...
+- ACM Queue | https://queue.acm.org/ | HTTP 403 | Attention Required! | Cloudflare
+- PyCoder's Weekly | https://pycoders.com/ | HTTP 200 | PyCoder’s Weekly | A Weekly Python Email Newsletter
+- kuketz-blog | https://www.kuketz-blog.de/ | HTTP 200 | Kuketz IT-Security Blog • IT-Sicherheit | Datenschutz | Hacking
+- Fly.io Blog | https://fly.io/blog | HTTP 200 | The Fly Blog
+- Toss Tech | https://toss.tech/ | HTTP 200 | 토스 기술 블로그, 토스 테크
+- 기억보단 기록을 | https://jojoldu.tistory.com/ | HTTP 200 | 기억보단 기록을
+- Записки программиста | https://eax.me/ | HTTP 200 | Записки программиста: блог о программировании, а также электронике, радио и 3D-печати
+- LLM Visualization | https://bbycroft.net/ | HTTP 200 | (无标题)
+- Steve Yegge | https://steve-yegge.medium.com/ | HTTP 403 | Attention Required! | Cloudflare
+- Can.ac | https://blog.can.ac/ | HTTP 200 | Can.ac
+- Tanya Reilly | https://www.noidea.dog/ | HTTP 200 | No Idea Blog
+- Chris Wellons | https://nullprogram.com/ | HTTP 200 | null program
+- Nitsan Wakart | https://psy-lob-saw.blogspot.com/ | HTTP 200 | Psychosomatic, Lobotomy, Saw
+- Martin Thompson | https://mechanical-sympathy.blogspot.com/ | HTTP 200 | Mechanical Sympathy
+- Tinyfool | https://tinyfool.com/ | HTTP 403 | Just a moment...
+- SmartKeyerror | https://smartkeyerror.com/ | HTTP 200 | 知其然, 知其所以然
+- 依云's Blog | https://blog.lilydjwg.me/ | HTTP 403 | Just a moment...
+- Michelle Barker | https://css-irl.info/ | HTTP 200 | CSS { In Real Life }
+- Temani Afif | https://css-tip.com/ | HTTP 200 | CSS Tip: Learn CSS the easy way
+- Nick Milo | https://www.linkingyourthinking.com/ | HTTP 200 | Linking Your Thinking
+- Manuel Moreale | https://manuelmoreale.com/ | HTTP 200 | The website’s maintenance post – Manu
+- Derek Lowe (In the Pipeline) | https://www.science.org/blogs/pipeline | HTTP 403 | Just a moment...
+- Soatok's Blog | https://soatok.blog/ | HTTP 200 | Dhole Moments - Software, Security, Cryptography, and Furries
+- 安全客 | https://www.anquanke.com/ | HTTP 200 | 安全KER - 安全资讯平台
+- The Unit of Caring | https://theunitofcaring.tumblr.com/ | HTTP 403 | Checking your browser...
+- cppreference 中文 | https://zh.cppreference.com/w/zh | HTTP 403 | Just a moment...
+- Toidicodedao | https://toidicodedao.com/ | HTTP 200 | Từ coder đến developer – Tôi đi code dạo | Lập trình viên giỏi không phải chỉ biết code
+- أكاديمية حسوب | https://academy.hsoub.com/ | HTTP 200 | أكاديمية حسوب | تعلم البرمجة بالعربية - دورات معتمدة وشروحات عالية الجودة
+- jgc.org | https://jgc.org/ | HTTP 200 | John Graham-Cumming
+- はてなブックマーク テクノロジー | https://b.hatena.ne.jp/hotentry/it | HTTP 200 | はてなブックマーク - 人気エントリー - テクノロジー
+- Xakep | https://xakep.ru/ | HTTP 200 | Хакер — Безопасность, разработка, DevOps
+- Manual do Usuário | https://manualdousuario.net/ | HTTP 403 | Just a moment...
+- Tecnoblog | https://tecnoblog.net/ | HTTP 403 | Just a moment...
+- Tweakers | https://tweakers.net/ | HTTP 403 | Access Denied
+- Frankwatching | https://www.frankwatching.com/ | HTTP 403 | Error 403 Forbidden
+- Il Software | https://www.ilsoftware.it/ | HTTP 301 | (无标题)
+- ももいろテクノロジー | https://inaz2.hatenablog.com/ | HTTP 200 | ももいろテクノロジー
+- @znz blog | https://blog.n-z.jp/ | HTTP 200 | @znz blog
+- Zoe's Blog | https://zoe.im/ | HTTP 200 | Zoe — AI Infra · 造工具的偏执狂
+- Latent Grove · 潜野 | https://blog.dimtide.com/ | HTTP 200 | Wenjie Cui
+- ibireme | https://blog.ibireme.com/ | HTTP 200 | Garan no dou | 一只魔法师的工坊
+- 张涛的开源实验室 | https://kymjs.com/ | HTTP 200 | 科研梦境室
+- Ken Norton | https://www.kenorton.com/ | HTTP 200 | (无标题)
+
+## 被裁掉（超出 500）
+
+- [B] AI for Software Engineers (Logan Thorneloe) | https://aiforswes.com/
+- [B] 0xkato | https://0xkato.xyz/
+- [B] Boris Tane | https://boristane.com/
+- [B] Lawrence Jones | https://blog.lawrencejones.dev/
+- [B] Marco Bambini | https://marcobambini.substack.com/
+- [B] Mario Zechner | https://mariozechner.at/
+- [B] thesephist | https://thesephist.com/
+- [B] Martin Alderson | https://martinalderson.com/
+- [B] Austin Z. Henley | https://austinhenley.com/
+- [C] Shreya Shankar | https://shreyashankar.com/
+- [C] John Langford | https://hunch.net/
+- [C] Claude Code Camp | https://claudecodecamp.com/
+- [C] Boyd Kane | https://boydkane.com/
+- [C] Yakko Majuri | https://blog.yakkomajuri.com/
+- [C] fulghum.io | https://fulghum.io/
+- [C] The Autodidacts | https://autodidacts.io/
+- [B] Sander Dieleman | https://benanne.github.io/
+- [C] Katja Grace | https://meteuphoric.com/
+- [C] Cameron Wolfe | https://cameronrwolfe.substack.com/
+- [C] TLDR AI | https://tldr.tech/ai
+- [C] Ben's Bites | https://www.bensbites.com/
+- [C] The Rundown AI | https://www.therundown.ai/
+- [C] Life Architect (Alan Thompson) | https://lifearchitect.ai/
+- [C] Dylan Castillo | https://dylancastillo.co/
+- [C] 胡拉图说 | https://hulatu.com/
+- [C] 远飞闲记 | https://leonhe.cn/
+- [C] 拾月的博客 | https://www.skyue.com/
+- [C] ChrAlpha's Blog | https://blog.ichr.me/
+- [B] Jake VanderPlas | https://jakevdp.github.io/
+- [B] Rands in Repose | https://randsinrepose.com/
+- [B] Real Python | https://realpython.com/
+- [C] Joel on Software | https://www.joelonsoftware.com/
+- [C] This Week in Rust | https://this-week-in-rust.org/
+- [C] Jessica Kerr | https://jessitron.com/
+- [C] Avdi Grimm | https://avdi.codes/
+- [C] Pat Shaughnessy | https://patshaughnessy.net/
+- [C] Aaron Patterson | https://tenderlovemaking.com/
+- [C] Matt Rocklin | https://matthewrocklin.com/
+- [C] Trey Hunner | https://treyhunner.com/
+- [C] Lara Hogan | https://larahogan.me/
+- [C] Coding Horror | https://blog.codinghorror.com/
+- [C] Jess Frazelle | https://jessfraz.com/
+- [C] Petri Kainulainen | https://www.petrikainulainen.net/
+- [C] Sandi Metz | https://sandimetz.com/
+- [C] Daniel Terhorst-North | https://dannorth.net/
+- [C] Gojko Adzic | https://gojko.net/
+- [C] Dan Bader | https://dbader.org/
+- [C] Mouse vs Python | https://blog.pythonlibrary.org/
+- [C] Kenneth Reitz | https://kennethreitz.org/
+- [C] Ardan Labs | https://www.ardanlabs.com/blog/
+- [C] Hackaday | https://hackaday.com/
+- [C] 犀利豆的博客 | https://xilidou.com/
+- [C] Nicksxs's Blog | https://nicksxs.me/
+- [C] 陈少文的网站 | https://www.chenshaowen.com/
+- [C] Glumes | https://glumes.com/
+- [C] 重归混沌的BLOG | https://blog.gotocoding.com/
+- [C] 阿尔的代码屋 | https://blog.algieba12.cn/
+- [C] HJ的技术杂谈 | https://www.rowkey.cn/
+- [C] 阁子 · dfine's Blog | https://dfine.tech/
+- [C] 码录集 CoderLog | https://www.coderlog.net/
+- [C] 杰哥的小笔记 | https://jia.je/
+- [C] 运维咖啡吧 | https://blog.ops-coffee.cn/
+- [C] 范叶亮 · Leo Van | https://leovan.me/
+- [C] 谭新宇的博客 | https://tanxinyu.work/
+- [C] 侯锐的思考与分享 | https://www.nosuchfield.com/
+- [C] 道轲的博客 · Dorck's Blog | https://dorck.cn/
+- [C] I'm OWenT | https://owent.net/
+- [C] Evan Windproof | https://evanwindproof.top/
+- [C] Chancel's blog | https://www.chancel.me/
+- [C] Wener Live & Life | https://wener.me/
+- [B] Mozilla Hacks | https://hacks.mozilla.org/
+- [B] CSS 魔法 | https://www.cssmagic.net/
+- [B] Be For Web | https://www.beforweb.com/
+- [C] Axel Rauschmayer | https://2ality.com/
+- [C] Zell Liew | https://zellwk.com/
+- [C] Kevin Powell | https://www.kevinpowell.co/
+- [C] Scott O'Hara | https://www.scottohara.me/
+- [C] Mariko Kosaka | https://kosamari.com/
+- [C] Jhey Tompkins | https://www.jhey.dev/
+- [C] Cassie Evans | https://www.cassie.codes/
+- [C] Chris Coyier | https://chriscoyier.net/
+- [C] Frank Chimero | https://frankchimero.com/
+- [C] Rauno Freiberg | https://rauno.me/
+- [C] Paco Coursey | https://paco.me/
+- [C] Tobias Ahlin | https://tobiasahlin.com/
+- [C] Steve Schoger | https://www.steveschoger.com/
+- [C] Adam Wathan | https://adamwathan.me/
+- [C] James Long | https://jameslong.name/
+- [C] Nicolas Bevacqua | https://ponyfoo.com/
+- [C] David Walsh | https://davidwalsh.name/
+- [C] Mathias Bynens | https://mathiasbynens.be/
+- [C] Tania Rascia | https://www.taniarascia.com/
+- [C] Fonts In Use | https://fontsinuse.com/
+- [C] Typewolf | https://www.typewolf.com/
+- [C] Sarah Drasner | https://www.sarahdrasnerdesign.com/
+- [C] A List Apart | https://alistapart.com/
+- [C] WebKit Blog | https://webkit.org/blog/
+- [C] V8 Blog | https://v8.dev/blog
+- [C] HTTP Archive | https://httparchive.org/reports/state-of-the-web
+- [C] Sacha Greif / State of JS | https://stateofjs.com/
+- [C] Jason Miller | https://jasonformat.com/
+- [C] Wes Bos | https://wesbos.com/
+- [C] 大漠 W3Cplus | https://www.w3cplus.com/
+- [C] 罗磊的独立博客 | https://www.luolei.org/
+- [C] 站酷 | https://www.zcool.com.cn/
+- [C] UI 中国 | https://www.ui.cn/
+- [C] icodex | https://icodex.me/
+- [C] 粥里有勺糖 | https://sugarat.top/
+- [C] 晚晴幽草轩 | https://jeffjade.com/
+- [C] CSS森林 | https://www.cssforest.org/
+- [C] Nathan Barry | https://nathanbarry.com/
+- [C] Jon Yongfook | https://www.yongfook.com/
+- [C] Sahil Lavingia | https://sahillavingia.com/
+- [C] Starter Story | https://www.starterstory.com/
+- [C] Product Talk | https://www.producttalk.org/
+- [C] Mind the Product | https://www.mindtheproduct.com/
+- [C] Jonathan Stark | https://jonathanstark.com/
+- [C] Justin Welsh | https://justinwelsh.me/
+- [C] Thomas Frank | https://thomasjfrank.com/
+- [C] Failory | https://www.failory.com/
+- [C] Acquired | https://www.acquired.fm/
+- [C] Kyla Scanlon | https://kyla.io/
+- [C] Y Combinator Blog | https://www.ycombinator.com/blog
+- [C] 张洪Heo | https://blog.zhheo.com/
+- [C] 愆伏 - 互联网杂谈 | https://tortorse.com/
+- [C] 王佳冬中文博客 | https://wjd.name/
+- [C] Daniel的随想 | https://superdaniel.cn/
+- [C] 见字如面 | https://hiwannz.com/
+- [C] maxOS - 探索产品设计的科学 | https://maxoxo.me/
+- [C] 云游君的小站 | https://www.yunyoujun.cn/
+- [C] Ryan Holiday | https://ryanholiday.net/
+- [C] The Creative Independent | https://thecreativeindependent.com/
+- [C] 99% Invisible | https://99percentinvisible.org/
+- [C] flomo 101 | https://help.flomoapp.com/
+- [C] 卡片创作实验室 | https://www.cnfeat.com/
+- [C] Owen | https://www.owenyoung.com/
+- [C] 欧雷流 | https://ourai.ws/
+- [C] LearnData 开源笔记 | https://newzone.top/
+- [C] 局域自由博客 | https://localfreedom.pages.dev/
+- [C] 彭宏豪的个人博客 | https://penghh.fun/
+- [C] 小陶持续精进 | https://whyya.xyz/
+- [C] 陈杨树下 By DemoChen | https://demochen.com/
+- [C] CatCoding | https://catcoding.me/
+- [C] M-x Chris-An-Emacser | https://chriszheng.science/
+- [C] KAIX.IN | https://kaix.in/
+- [C] Dennis - 专注个人成长 | https://domon.cn/
+- [B] Changelog | https://changelog.com/
+- [B] HelloGitHub | https://hellogithub.com/
+- [B] 量子位 | https://www.qbitai.com/
+- [B] 掘金翻译计划 | https://github.com/xitu/gold-miner
+- [B] V2EX | https://www.v2ex.com/
+- [B] Android 开发技术周报 | http://www.androidweekly.cn/
+- [B] 人人都是产品经理 | https://www.woshipm.com/
+- [C] Nextdraft | https://nextdraft.com/
+- [C] Why Is This Interesting? | https://whyisthisinteresting.substack.com/
+- [C] Product Hunt | https://www.producthunt.com/
+- [C] Frontend Focus | https://frontendfocus.com/
+- [C] Node Weekly | https://nodeweekly.com/
+- [C] React Status | https://react.statuscode.com/
+- [C] DB Weekly | https://dbweekly.com/
+- [C] Ruby Weekly | https://rubyweekly.com/
+- [C] Golang Weekly | https://golangweekly.com/
+- [C] Longreads | https://longreads.com/
+- [C] Software Lead Weekly | https://softwareleadweekly.com/
+- [C] TLDR Newsletter | https://tldr.tech/
+- [C] The Register | https://www.theregister.com/
+- [C] The New Stack | https://thenewstack.io/
+- [C] Ars Technica | https://arstechnica.com/
+- [C] Communications of the ACM | https://cacm.acm.org/
+- [C] Logic Magazine | https://logicmag.io/
+- [C] Futurepedia | https://www.futurepedia.io/
+- [C] There's An AI For That | https://theresanaiforthat.com/
+- [C] 利器 | https://liqi.io/
+- [C] Solidot | https://www.solidot.org/
+- [C] TesterHome | https://testerhome.com/
+- [C] Tildes | https://tildes.net/
+- [C] Boing Boing | https://boingboing.net/
+- [C] Swissmiss | https://www.swissmiss.com/
+- [C] Python Graph Gallery | https://python-graph-gallery.com/
+- [C] R Graph Gallery | https://r-graph-gallery.com/
+- [C] Gil Kalai | https://gilkalai.wordpress.com/
+- [C] John Baez (Azimuth) | https://johncarlosbaez.wordpress.com/
+- [C] Knowable Magazine | https://www.knowablemagazine.org/
+- [C] Matrix67 | https://matrix67.com/blog/
+- [C] Eagereyes | https://eagereyes.org/
+- [C] Elijah Meeks | https://elijahmeeks.com/
+- [C] Jason Davies | https://www.jasondavies.com/
+- [C] Polygraph | https://polygraph.cool/
+- [C] Sabine Hossenfelder | https://backreaction.blogspot.com/
+- [C] Peter Woit | https://www.math.columbia.edu/~woit/wordpress/
+- [C] Math with Bad Drawings | https://mathwithbaddrawings.com/
+- [C] Setosa | https://setosa.io/
+- [C] JSTOR Daily | https://daily.jstor.org/
+- [C] Data Viz Project | https://datavizproject.com/
+- [C] Atlas Obscura | https://www.atlasobscura.com/
+- [C] The Public Domain Review | https://publicdomainreview.org/
+- [C] xkcd | https://xkcd.com/
+- [C] 果壳 | https://www.guokr.com/
+- [C] 环球科学 | https://www.huanqiukexue.com/
+- [C] 橙树志 · citydatum | https://citydatum.cn/
+- [B] Neil Madden | https://neilmadden.blog/
+- [B] lcamtuf | https://lcamtuf.coredump.cx/
+- [B] djb (cr.yp.to) | https://cr.yp.to/
+- [B] 腾讯玄武实验室 | https://xuanwulab.github.io/
+- [B] mobilsicher.de | https://mobilsicher.de/
+- [B] Flu Project | https://www.flu-project.com/
+- [B] Hispasec Una Al Día | https://unaaldia.hispasec.com/
+- [B] Security.NL | https://www.security.nl/
+- [C] Didier Stevens | https://blog.didierstevens.com/
+- [C] Graham Cluley | https://grahamcluley.com/
+- [C] Errata Security | https://blog.erratasec.com/
+- [C] Nadim Kobeissi | https://nadim.computer/
+- [C] Adam Shostack | https://adam.shostack.org/
+- [C] SANS Internet Storm Center | https://isc.sans.edu/
+- [C] Malwarebytes Labs | https://www.malwarebytes.com/blog
+- [C] MalwareTech | https://www.malwaretech.com/
+- [C] 安全内参 | https://www.secrss.com/
+- [C] Jean-Philippe Aumasson | https://www.aumasson.jp/
+- [C] Sam Curry | https://samcurry.net/
+- [C] SentinelOne Labs | https://www.sentinelone.com/labs/
+- [C] Unit 42 | https://unit42.paloaltonetworks.com/
+- [C] Check Point Research | https://research.checkpoint.com/
+- [C] ESET WeLiveSecurity | https://www.welivesecurity.com/
+- [C] Google Threat Intelligence | https://cloud.google.com/blog/topics/threat-intelligence
+- [C] Volexity | https://www.volexity.com/blog/
+- [C] The Hacker News | https://thehackernews.com/
+- [C] BleepingComputer | https://www.bleepingcomputer.com/
+- [C] Risky Business | https://risky.biz/
+- [C] 先知社区 | https://xz.aliyun.com/
+- [C] 奇安信威胁情报中心 | https://ti.qianxin.com/
+- [C] Greg Mankiw | https://gregmankiw.blogspot.com/
+- [C] Mainly Macro | https://mainlymacro.blogspot.com/
+- [C] Worthwhile Canadian Initiative | https://worthwhile.typepad.com/
+- [C] Freakonomics | https://freakonomics.com/
+- [C] Conversable Economist | https://conversableeconomist.com/
+- [C] Econbrowser | https://econbrowser.com/
+- [C] Information Processing (Steve Hsu) | https://infoproc.blogspot.com/
+- [C] Palladium Magazine | https://www.palladiummag.com/
+- [C] Public Books | https://www.publicbooks.org/
+- [C] LA Review of Books | https://lareviewofbooks.org/
+- [C] Lithub | https://lithub.com/
+- [C] Futility Closet | https://www.futilitycloset.com/
+- [C] Big Think | https://bigthink.com/
+- [C] 胡涂说 | https://hutusi.com/
+- [C] 王登科-DK博客 | https://greatdk.com/
+- [C] 随轩 – 古雴的哲学茶馆 | https://yilinhut.net/
+- [C] 土木坛子 | https://tumutanzi.com/
+- [C] 凡人琐忆 | https://blog.qizhen.xyz/
+- [B] React 中文文档 | https://zh-hans.react.dev/
+- [B] Rust 程序设计语言（中文版） | https://kaisery.github.io/trpl-zh-cn/
+- [B] 吴师兄学算法 | https://www.cxyxiaowu.com/
+- [C] Tech Interview Handbook | https://www.techinterviewhandbook.org/
+- [C] ByteByteGo | https://bytebytego.com/
+- [C] The Algorithms | https://the-algorithms.com/
+- [C] Kaggle Learn | https://www.kaggle.com/learn
+- [C] Hugging Face LLM Course | https://huggingface.co/learn
+- [C] Pro Git | https://git-scm.com/book/zh/v2
+- [C] Java 全栈知识体系 | https://www.pdai.tech/
+- [C] Vue.js 文档 | https://cn.vuejs.org/
+- [C] Go 语言高级编程 | https://chai2010.cn/advanced-go-programming-book/
+- [C] NeetCode | https://neetcode.io/
+- [C] High Scalability | https://highscalability.com/
+- [C] Designing Data-Intensive Applications | https://dataintensive.net/
+- [C] Execute Program | https://www.executeprogram.com/
+- [C] SQLBolt | https://sqlbolt.com/
+- [C] PostgreSQL Exercises | https://pgexercises.com/
+- [C] RegexOne | https://regexone.com/
+- [C] Learn X in Y Minutes | https://learnxinyminutes.com/
+- [C] DevDocs | https://devdocs.io/
+- [C] Class Central | https://www.classcentral.com/
+- [C] Go by Example | https://gobyexample.com/
+- [C] The Missing Semester（中文） | https://missing-semester-cn.github.io/
+- [C] 菜鸟教程 | https://www.runoob.com/
+- [C] 印记中文 | https://www.docschina.org/
+- [C] 极客时间 | https://time.geekbang.org/
+- [C] 深入高可用系统原理与设计 | https://www.thebyte.com.cn/
+- [B] PingCAP Blog | https://www.pingcap.com/blog/
+- [B] Qwen Blog | https://qwenlm.github.io/blog/
+- [B] Hugging Face Blog | https://huggingface.co/blog
+- [B] Modal Blog | https://modal.com/blog
+- [B] Evidently AI Blog | https://www.evidentlyai.com/blog
+- [C] PlanetScale Blog | https://planetscale.com/blog
+- [C] Apple Machine Learning Research | https://machinelearning.apple.com/
+- [C] AWS Architecture Blog | https://aws.amazon.com/blogs/architecture/
+- [C] Databricks Blog | https://www.databricks.com/blog
+- [C] Meta AI Blog | https://ai.meta.com/blog/
+- [C] 有赞技术 | https://tech.youzan.com/
+- [C] 凹凸实验室 | https://aotu.io/
+- [C] Pinecone Learning Center | https://www.pinecone.io/learn/
+- [C] Ollama Blog | https://ollama.com/blog
+- [C] LangChain Blog | https://blog.langchain.com/
+- [C] Anyscale Blog | https://www.anyscale.com/blog
+- [C] Replicate Blog | https://replicate.com/blog
+- [C] Mistral News | https://mistral.ai/news
+- [C] 百度 FEX | https://fex-team.github.io/
+- [C] Percona Database Blog | https://www.percona.com/blog/
+- [C] pganalyze Blog | https://pganalyze.com/blog
+- [C] Bruce Momjian | https://momjian.us/
+- [C] Depesz | https://www.depesz.com/
+- [C] Robert Haas | https://rhaas.blogspot.com/
+- [B] Jbee.io | https://jbee.io/
+- [B] 재그지그의 개발 블로그 | https://wormwlrm.github.io/
+- [B] 김태호 | https://taeho.io/
+- [B] K리그 프로그래머 | https://jeho.page/
+- [B] ZeroCho Blog | https://www.zerocho.com/
+- [B] 개발은 차갑다 | https://haward.tistory.com/
+- [B] Miss Booleana | https://miss-booleana.de/
+- [B] Leitmedium | https://www.leitmedium.de/
+- [B] Linux und Ich | https://linuxundich.de/
+- [B] Wolfgang Wagner – TYPO3 lernen | https://wwagner.net/
+- [B] Dirk Helbert Blog | https://blog.dirk-helbert.de/
+- [B] schieb.de | https://www.schieb.de/
+- [B] entwickler.de Blog | https://entwickler.de/blog/
+- [B] Pascal Martin | https://blog.pascal-martin.fr/
+- [B] Geeek.org | https://www.geeek.org/
+- [B] Benoit Gouthière | https://benoit.gouthiere.be/
+- [B] Blog de Jérémy DECOOL | https://www.jdecool.fr/blog.html
+- [B] Damyr | https://www.damyr.fr/
+- [B] Code Heroes | https://codeheroes.fr/
+- [B] FLOZz' Blog | https://blog.flozz.fr/
+- [B] CODE DESIGN fr | https://codedesign.fr/
+- [B] Victorhck in the free world | https://victorhckinthefreeworld.com/
+- [B] Picando Código | https://picandocodigo.net/
+- [B] Server Admin | https://serveradmin.ru/
+- [B] iMasters | https://imasters.com.br/
+- [B] ItalianCoders | https://italiancoders.it/
+- [B] HTML.it | https://www.html.it/
+- [C] Mindsers Blog | https://mindsers.blog/
+- [C] Emezeta.COM | https://www.emezeta.com/
+- [C] Pplware | https://pplware.sapo.pt/
+- [C] Punto Informatico | https://www.punto-informatico.it/
+- [C] AG Connect | https://www.agconnect.nl/
+
+## 死链或无法访问
+
+- [C] Thinking With Type | https://thinkingwithtype.com/ | HTTP 0 | curl exit 28 | https://thinkingwithtype.com/
+- [C] Thomas Steiner | https://tomayac.com/ | HTTP 0 | curl exit 28 | https://tomayac.com/
+- [A] 冴羽的博客 | https://mqyqingfeng.github.io/ | HTTP 404 |  | https://mqyqingfeng.github.io/
+- [B] Dave Winer | https://scripting.com/ | HTTP 0 | curl exit 35 | https://scripting.com/
+- [C] 湾区日报 | https://wanqu.org/ | HTTP 0 | curl exit 35 | https://wanqu.org/
+- [C] The Functional Art | https://www.thefunctionalart.com/ | HTTP 0 | curl exit 60 | https://www.thefunctionalart.com/
+- [C] 科学松鼠会 | https://songshuhui.net/ | HTTP 0 | curl exit 28 | https://songshuhui.net/
+- [A] fefe's blog | https://blog.fefe.de/ | HTTP 0 | curl exit 35 | https://blog.fefe.de/
+- [C] 腾讯 AlloyTeam | https://www.alloyteam.com/ | HTTP 0 | curl exit 35 | https://www.alloyteam.com/
+- [A] 奥 一穂 (Kazuho Oku) | https://blog.kazuhooku.com/ | HTTP 0 | curl exit 35 | https://blog.kazuhooku.com/
+- [A] The Intrinsic Perspective (Erik Hoel) | https://www.erikhoel.substack.com/ | HTTP 0 | curl exit 35 | https://www.erikhoel.substack.com/
+- [B] 腾讯 CDC | https://cdc.tencent.com/ | HTTP 0 | curl exit 35 | https://cdc.tencent.com/
+- [C] 扯氮集 | https://weiwuhui.com/ | HTTP 0 | curl exit 35 | https://weiwuhui.com/
+- [C] 独元殇 Web 出海 | https://ccgxk.com/ | HTTP 0 | curl exit 35 | https://ccgxk.com/
+
+## 未核验
+

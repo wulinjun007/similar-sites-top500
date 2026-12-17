@@ -1,0 +1,23 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 中文补充候选（逐一核验在线后收录）
+A|zh|个人|eng-zh|bang's blog|https://blog.cnbang.net/|iOS、前端、Agent|前端与 iOS 工程师 bang 的技术与产品思考，低频更新|
+A|zh|个人|eng-zh|Keen on Android|https://androidperformance.com/|Android、性能|Android 性能优化系列文章|
+B|zh|个人|eng-zh|SmartKeyerror|https://smartkeyerror.com/|Rust、系统、编程语言|知其然而知其所以然的系统与语言笔记|
+B|zh|小团队|eng-zh|Linux 内核之旅|https://www.kerneltravel.net/|Linux 内核|Linux 内核学习路线与文章|
+B|zh|小团队|eng-zh|蜗窝科技|http://www.wowotech.net/|Linux 内核、电源管理|Linux 内核子系统的中文深入分析|
+B|zh|个人|eng-zh|Lenciel|https://www.lenciel.com/|技术、产品、创业|Lenciel 的技术与产品思考|
+B|zh|媒体|eng-zh|Java 技术栈|https://www.javastack.cn/|Java|Java 教程与面试资料|
+B|zh|小团队|eng-zh|良许教程网|https://www.lxlinux.net/|Linux、命令行|Linux 命令与 Shell 的入门教程|
+B|zh|个人|frontend|CSS 魔法|https://www.cssmagic.net/|CSS、前端、AI 应用|CSS 魔法的前端与 AI 应用开发笔记|
+B|zh|个人|frontend|Be For Web|https://www.beforweb.com/|用户体验设计|关注互联网产品用户体验设计的老站|
+B|zh|小团队|frontend|腾讯 CDC|https://cdc.tencent.com/|体验设计|腾讯用户研究与体验设计部的文章|
+B|zh|社区|curation|Android 开发技术周报|http://www.androidweekly.cn/|Android、周报|每周精选 Android 技术文章|
+B|zh|媒体|curation|人人都是产品经理|https://www.woshipm.com/|产品经理|产品经理聚集的学习交流平台|
+B|zh|个人|tutorials|吴师兄学算法|https://www.cxyxiaowu.com/|算法、图解|图解算法与在线题库|
+A|zh|小团队|tutorials|TLCL（Linux 命令行）|https://billie66.github.io/TLCL/|Linux 命令行|The Linux Command Line 的中文翻译|
+B|zh|小团队|security|腾讯玄武实验室|https://xuanwulab.github.io/|安全研究|腾讯玄武实验室的研究文章|
+A|zh|个人|product|图拉鼎|https://imtx.me/|独立开发、Mac|老牌独立开发者的产品与生活记录|
+B|zh|小团队|learning|Obsidian 文档咖啡豆版|https://obsidian.vip/|Obsidian、知识管理|中文 Obsidian 文档与使用技巧|
+B|zh|个人|learning|书伴|https://kindlefere.com/|电子书、阅读|电子书与 Kindle 技巧的中文站|
+B|zh|媒体|science|知识分子|https://zhishifenzi.com/|科学、人文|科学、人文与思想类的中文平台|
+B|zh|社区|ai-zh|VALSE|https://www.valser.org/|计算机视觉、学术报告|计算机视觉青年学者研讨会的主页|

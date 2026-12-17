@@ -1,0 +1,63 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 教程与结构化知识库
+S|en|社区|tutorials|freeCodeCamp|https://www.freecodecamp.org/|编程、课程|免费的编程课程与技术文章库|
+S|en|小团队|tutorials|The Odin Project|https://www.theodinproject.com/|全栈、课程|免费开源的全栈 Web 开发课程|
+S|en|小团队|tutorials|roadmap.sh|https://roadmap.sh/|学习路线|各技术方向的学习路线图|
+S|en|小团队|tutorials|Teach Yourself Computer Science|https://teachyourselfcs.com/|计算机自学|计算机科学自学路线的经典页面|
+S|en|小团队|tutorials|Nand2Tetris|https://www.nand2tetris.org/|计算机系统、课程|从与非门到俄罗斯方块的课程|
+S|en|小团队|tutorials|Crafting Interpreters|https://craftinginterpreters.com/|编译器、书籍|免费在线的编译器实现教程|
+S|en|个人|tutorials|Beej's Guide to Network Programming|https://beej.us/guide/bgnet/|网络编程、socket|socket 编程最经典的入门指南|
+S|en|小团队|tutorials|Operating Systems: Three Easy Pieces|https://pages.cs.wisc.edu/~remzi/OSTEP/|操作系统、教材|免费操作系统教材|
+S|en|小团队|tutorials|System Design Primer|https://github.com/donnemartin/system-design-primer|系统设计|GitHub 上最系统的系统设计入门仓库|
+S|en|小团队|tutorials|Build Your Own X|https://github.com/codecrafters-io/build-your-own-x|动手造轮子|自己实现数据库、Git、容器的教程合集|
+S|en|小团队|tutorials|The Missing Semester|https://missing.csail.mit.edu/|命令行、工具|MIT 教你学校没教的工具课|
+S|en|小团队|tutorials|Exercism|https://exercism.org/|练习、代码点评|带真人点评的编程练习平台|
+S|zh|社区|tutorials|CS 自学指南|https://csdiy.wiki/|计算机自学|中文化的计算机自学路线与课程点评|
+S|zh|个人|tutorials|廖雪峰的官方网站|https://www.liaoxuefeng.com/|Python、JavaScript、Git|中文圈使用最广的编程教程站|
+S|zh|社区|tutorials|OI Wiki|https://oi-wiki.org/|算法、竞赛|竞赛编程知识库|
+S|zh|个人|tutorials|Hello 算法|https://www.hello-algo.com/|算法、图解|动画图解数据结构与算法的开源教程|
+S|zh|个人|tutorials|JavaGuide|https://javaguide.cn/|Java、面试|Java 学习与面试的知识体系|
+S|zh|个人|tutorials|小林 coding|https://www.xiaolincoding.com/|网络、操作系统、MySQL、Redis|图解计算机基础系列的作者|
+S|zh|小团队|tutorials|现代 JavaScript 教程|https://zh.javascript.info/|JavaScript|被翻译成多语言的现代 JavaScript 教程|
+S|zh|个人|tutorials|ECMAScript 6 入门|https://es6.ruanyifeng.com/|ES6|阮一峰的 ES6 入门开源书|
+S|zh|小团队|tutorials|鸟哥的 Linux 私房菜|https://linux.vbird.org/|Linux|中文最经典的 Linux 入门书|
+S|zh|小团队|tutorials|动手学深度学习|https://zh.d2l.ai/|深度学习、李沐|李沐等人的交互式深度学习教材|
+A|en|小团队|tutorials|CS50|https://cs50.harvard.edu/x/|计算机科学、课程|哈佛最有名的计算机入门课|
+A|en|小团队|tutorials|MIT OpenCourseWare|https://ocw.mit.edu/|公开课|麻省理工的免费公开课|
+A|en|小团队|tutorials|Refactoring.Guru|https://refactoring.guru/|重构、设计模式|重构与设计模式的图解教程|
+A|en|小团队|tutorials|VisuAlgo|https://visualgo.net/en|算法可视化|数据结构与算法的可视化演示|
+A|en|小团队|tutorials|Learn Git Branching|https://learngitbranching.js.org/|Git|交互式的 Git 分支练习|
+A|en|个人|tutorials|Tech Interview Handbook|https://www.techinterviewhandbook.org/|面试|技术面试的免费手册|
+A|en|小团队|tutorials|ByteByteGo|https://bytebytego.com/|系统设计|Alex Xu 的图解系统设计|
+A|en|小团队|tutorials|The Algorithms|https://the-algorithms.com/|算法|多语言算法实现合集|
+A|en|小团队|tutorials|Kaggle Learn|https://www.kaggle.com/learn|数据科学、练习|短小精悍的数据科学练习课|
+A|en|小团队|tutorials|Hugging Face LLM Course|https://huggingface.co/learn|LLM、NLP、课程|Hugging Face 的免费 LLM 与 NLP 课程|
+A|en|小团队|tutorials|Pro Git|https://git-scm.com/book/zh/v2|Git|Git 官方书，含中文版|
+A|zh|小团队|tutorials|网道|https://wangdoc.com/|JavaScript、TypeScript、文档|阮一峰主持的中文技术文档系列|
+A|zh|个人|tutorials|TypeScript 入门教程|https://ts.xcatliu.com/|TypeScript|简明清晰的 TypeScript 入门|
+A|zh|个人|tutorials|图解 React|https://react.iamkasong.com/|React、源码|图解 React 原理的中文站|
+A|zh|小团队|tutorials|二哥的 Java 进阶之路|https://javabetter.cn/|Java|Java 进阶路线的中文教程|
+A|zh|小团队|tutorials|Java 全栈知识体系|https://www.pdai.tech/|Java、全栈|Java 全栈知识图谱|
+A|zh|个人|tutorials|labuladong 的算法小抄|https://labuladong.online/|算法|算法框架化学习的中文站|
+A|zh|个人|tutorials|代码随想录|https://programmercarl.com/|算法|按顺序刷算法题的路线|
+A|zh|个人|tutorials|Docker —— 从入门到实践|https://yeasy.gitbook.io/docker_practice|Docker|Docker 中文开源书|
+A|zh|小团队|tutorials|cppreference 中文|https://zh.cppreference.com/w/zh|C++、参考|C++ 参考文档中文版|
+A|zh|小团队|tutorials|React 中文文档|https://zh-hans.react.dev/|React|React 官方中文文档|
+A|zh|小团队|tutorials|Vue.js 文档|https://cn.vuejs.org/|Vue|Vue 官方中文文档|
+A|zh|小团队|tutorials|Rust 程序设计语言（中文版）|https://kaisery.github.io/trpl-zh-cn/|Rust|Rust 官方书的中文翻译|
+A|zh|小团队|tutorials|Go 语言高级编程|https://chai2010.cn/advanced-go-programming-book/|Go|Go 高级主题的开源中文书|
+B|en|小团队|tutorials|NeetCode|https://neetcode.io/|算法、面试|按路线刷题的面试练习站|
+B|en|个人|tutorials|High Scalability|https://highscalability.com/|架构、可扩展性|大型网站架构案例的聚合|
+B|en|个人|tutorials|Designing Data-Intensive Applications|https://dataintensive.net/|分布式系统、书|《DDIA》的官方主页与延伸阅读|
+B|en|个人|tutorials|Execute Program|https://www.executeprogram.com/|编程、记忆|基于间隔重复的编程课程|
+B|en|小团队|tutorials|SQLBolt|https://sqlbolt.com/|SQL|交互式 SQL 教程|
+B|en|小团队|tutorials|PostgreSQL Exercises|https://pgexercises.com/|PostgreSQL|交互式 PostgreSQL 练习|
+B|en|小团队|tutorials|RegexOne|https://regexone.com/|正则表达式|交互式正则教程|
+B|en|小团队|tutorials|Learn X in Y Minutes|https://learnxinyminutes.com/|语言速览|各语言语法的速览页|
+B|en|小团队|tutorials|DevDocs|https://devdocs.io/|文档|聚合在一处的离线 API 文档|
+B|en|小团队|tutorials|Class Central|https://www.classcentral.com/|MOOC|在线课程搜索引擎|
+B|en|小团队|tutorials|Go by Example|https://gobyexample.com/|Go|示例驱动的 Go 教程|
+B|en|小团队|tutorials|The Missing Semester（中文）|https://missing-semester-cn.github.io/|命令行|Missing Semester 的中文翻译|
+B|zh|小团队|tutorials|菜鸟教程|https://www.runoob.com/|入门教程|中文使用最广的基础语法教程|
+B|zh|小团队|tutorials|印记中文|https://www.docschina.org/|文档翻译|前端框架文档的中文翻译|
+B|zh|小团队|tutorials|极客时间|https://time.geekbang.org/|付费课程、技术|国内最有影响力的技术付费课程平台|

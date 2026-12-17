@@ -1,0 +1,36 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 其他语种科技站
+S|ru|社区|other-lang|Habr|https://habr.com/ru/|俄语、技术社区|俄语圈最大的技术社区|
+S|ko|公司团队|other-lang|Naver D2|https://d2.naver.com/|韩语、工程|Naver 的工程技术博客|
+S|ko|公司团队|other-lang|Toss Tech|https://toss.tech/|韩语、金融科技|Toss 的工程与设计文章|
+S|ko|公司团队|other-lang|Kakao Tech|https://tech.kakao.com/|韩语、工程|Kakao 的技术博客|
+A|ko|公司团队|other-lang|LINE Engineering|https://engineering.linecorp.com/ko/|韩语、工程|LINE 的工程技术博客|
+A|ja|媒体|other-lang|Publickey|https://www.publickey1.jp/|日语、科技新闻|日语圈质量最高的科技新闻站之一|
+A|ja|个人|other-lang|奥 一穂 (Kazuho Oku)|https://blog.kazuhooku.com/|日语、Web、HTTP|HTTP 与 Web 安全专家的博客|
+A|fr|个人|other-lang|Korben|https://korben.info/|法语、科技|法语圈最受欢迎的科技博客之一|
+A|fr|媒体|other-lang|Next INpact|https://next.ink/|法语、科技政策|法语深度科技新闻|
+A|fr|社区|other-lang|Developpez.com|https://developpez.com/|法语、开发|法语开发者社区与教程|
+A|fr|社区|other-lang|LinuxFr.org|https://linuxfr.org/|法语、自由软件|法语自由软件社区新闻站|
+A|pt|个人|other-lang|AkitaOnRails|https://akitaonrails.com/|葡语、Ruby|巴西最有影响力的开发者博客|
+A|pl|小团队|other-lang|Niebezpiecznik|https://niebezpiecznik.pl/|波兰语、安全|波兰语最重要的安全新闻站|
+A|vi|个人|other-lang|Toidicodedao|https://toidicodedao.com/|越南语、编程|越南语编程与技术的知名博客|
+A|ar|小团队|other-lang|أكاديمية حسوب|https://academy.hsoub.com/|阿拉伯语、编程教育|阿拉伯语最系统的编程学习平台|
+B|ja|个人|other-lang|jgc.org|https://jgc.org/|日语、硬件|日本工程师的硬件与复古计算博客|
+B|ja|社区|other-lang|はてなブックマーク テクノロジー|https://b.hatena.ne.jp/hotentry/it|日语、科技聚合|日语圈科技热门链接|
+B|ru|媒体|other-lang|Tproger|https://tproger.ru/|俄语、编程|俄语编程与职业媒体|
+B|ru|媒体|other-lang|Xakep|https://xakep.ru/|俄语、安全|俄语安全杂志|
+B|ru|媒体|other-lang|OpenNet|https://www.opennet.ru/|俄语、开源|俄语开源与 Linux 新闻|
+B|es|个人|other-lang|midu.dev|https://midu.dev/|西班牙语、前端|西语圈最受欢迎的前端创作者之一|
+B|es|小团队|other-lang|Microsiervos|https://www.microsiervos.com/|西班牙语、科技|西语圈的科技奇闻博客|
+B|es|媒体|other-lang|Wwwhat's new|https://wwwhatsnew.com/|西班牙语、应用|西语圈 App 与网络应用推荐|
+B|pt|媒体|other-lang|Manual do Usuário|https://manualdousuario.net/|葡语、科技|巴西最有口碑的科技博客之一|
+B|pt|媒体|other-lang|Tecnoblog|https://tecnoblog.net/|葡语、科技|巴西科技媒体|
+B|pt|社区|other-lang|Tableless|https://tableless.com.br/|葡语、前端|巴西前端开发社区|
+B|nl|媒体|other-lang|Tweakers|https://tweakers.net/|荷兰语、硬件|荷兰语最大的科技与硬件社区|
+B|nl|媒体|other-lang|Frankwatching|https://www.frankwatching.com/|荷兰语、营销科技|荷兰语数字营销与科技博客|
+B|de|媒体|other-lang|heise Developer|https://www.heise.de/developer|德语、开发|德语圈的开发者技术杂志|
+B|cs|媒体|other-lang|Lupa.cz|https://www.lupa.cz/|捷克语、互联网|捷克语互联网与数字政策深度报道|
+B|ko|社区|other-lang|GeekNews|https://news.hada.io/|韩语、科技社区|韩国开发者们的科技链接社区|
+B|pl|媒体|other-lang|Antyweb|https://antyweb.pl/|波兰语、科技|波兰语科技新闻|
+B|it|媒体|other-lang|Il Software|https://www.ilsoftware.it/|意大利语、软件|意大利语老牌软件资讯站|
+B|fr|媒体|other-lang|Frandroid|https://www.frandroid.com/|法语、安卓|法语安卓与移动科技媒体|

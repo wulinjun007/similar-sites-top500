@@ -1,0 +1,38 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 2023 年后活跃的英文 AI 实践类个人站（来源：HN Algolia 按关键词聚合 + 策展目录，逐站取回首页后收录）
+A|en|个人|ai-eng|Geoffrey Huntley|https://ghuntley.com/|Coding Agent、Ralph loop、AI 辅助开发|高频更新的一线 agent 编码实践记录，Ralph loop 的发源地|
+A|en|个人|ai-eng|Philipp Schmid|https://www.philschmid.de/|Agent、MCP、上下文工程、微调|Google DeepMind 工程师带代码的 agent、MCP 与微调实践文|
+A|en|个人|ai-eng|Exploring Language Models (Maarten Grootendorst)|https://newsletter.maartengrootendorst.com/|LLM 可视化讲解、Agent harness、MoE|用图解把 LLM 内部机制讲透的个人通讯|
+A|en|个人|ai-eng|Drew Breunig|https://www.dbreunig.com/|上下文工程、RAG、Agent|上下文工程系列有一手实验，更新频繁|
+A|en|个人|ai-eng|Harper Reed|https://harper.blog/|LLM 代码生成工作流、Agent、本地 AI|LLM 代码生成工作流一文被广泛引用，持续记录 agent 搭建过程|
+A|en|个人|ai-eng|Geoffrey Litt|https://www.geoffreylitt.com/|可塑软件、AI 原生界面、LLM 交互设计|从界面与工具设计角度写 LLM 应用的原创长文|
+A|en|个人|ai-eng|crawshaw blog (David Crawshaw)|https://crawshaw.io/|用 LLM 编程、Agent、Agent 经济性|How I program with LLMs 系列被大量引用，篇篇是一手经验|
+A|en|个人|ai-eng|Vicki Boykis|https://vickiboykis.com/|本地 LLM、检索与排序、Embedding|本地模型与检索工程的实测长文，高产|
+A|en|个人|ai-eng|Max Woolf|https://minimaxir.com/|LLM 实验、提示工程、价格分析|以数据实验和图表见长的 AI 实践博客|
+A|en|个人|ai-eng|Peter Steinberger|https://steipete.me/|Agentic engineering、Claude Code|以 build-in-public 方式记录 AI 工具开发|
+B|en|个人|ai-eng|Alex Kim|https://alex000kim.com/|Harness engineering、Claude Code 内部机制|对 Claude Code 源码的逆向拆解被广泛引用|
+B|en|个人|ai-eng|Can.ac|https://blog.can.ac/|Agent harness、上下文压缩|用对照实验说明 harness 对编码模型的影响|
+B|en|个人|ai-eng|Giles Thomas|https://gilesthomas.com/|从零训练 GPT-2、JAX|一步步复现并改进 GPT-2 的一手训练记录|
+B|en|个人|ai-eng|Shrivu Shankar|https://blog.sshh.io/|AI 编码工作流、Agent 安全|带实验的个人 AI 使用报告，例如让 100 个 agent 攻击自己|
+B|en|个人|ai-eng|SimEdw|https://simedw.com/|小模型训练、端侧推理|build-in-public 风格，每篇对应可运行的小模型或 agent 项目|
+B|en|个人|ai-eng|WTF In Tech (Bhavishya Pandit)|https://bhavishyapandit9.substack.com/|RAG、自托管 LLM、Agent 架构|一线 GenAI 工程师每周更新的落地指南|
+B|en|个人|ai-eng|AI for Software Engineers (Logan Thorneloe)|https://aiforswes.com/|AI 系统直觉、本地编码模型|面向工程师的 AI 实践通讯|
+B|en|个人|ai-eng|0xkato|https://0xkato.xyz/|LLM 原理、Codex 请求拆解|长篇原理讲解加客户端实际请求分析|
+B|en|个人|ai-eng|Boris Tane|https://boristane.com/|Claude Code 实践、AI 编码|有一手 Claude Code 工作流文章|
+B|en|个人|ai-eng|Lawrence Jones|https://blog.lawrencejones.dev/|Agent skills、MCP、AI 产品|incident.io 首席工程师写 AI 产品的经验|
+B|en|个人|ai-eng|Marco Bambini|https://marcobambini.substack.com/|SQLite、推理引擎、Agent 记忆|sqlite.ai 创始人的系统级实践文|
+B|en|个人|ai-eng|Mario Zechner|https://mariozechner.at/|Coding agent 构建、AI 编码工作流|自建极简 coding agent 的经验记录|
+B|en|个人|ai-eng|thesephist|https://thesephist.com/|AI 写作工具、LLM 应用设计|独立开发者的 AI 工具构建记录|
+B|en|个人|ai-eng|Martin Alderson|https://martinalderson.com/|Agent 性能、Agent 平台|Agent 平台创业者的实践总结，如 Making agents fast|
+B|en|个人|ai-eng|Austin Z. Henley|https://austinhenley.com/|AI 与开发者工具|AI 加开发者工具方向的研究者博客，文章对应可运行原型|
+C|en|个人|ai-eng|Claude Code Camp|https://claudecodecamp.com/|Claude Code 内部机制|每周更新，含 Claude Code 内部机制拆解，夹带课程推广|
+C|en|个人|ai-eng|Boyd Kane|https://boydkane.com/|LLM 失败模式、Agent 安全|持续更新的 LLM 失败模式分析，偏技术评论|
+C|en|个人|ai-eng|Yakko Majuri|https://blog.yakkomajuri.com/|AI Agent、Coding agent 沙箱|创业者视角的 agent 实践记录|
+C|en|个人|ai-eng|fulghum.io|https://fulghum.io/|本地 AI、自托管|个人自建 AI 与自托管项目的记录|
+C|en|小团队|ai-eng|The Autodidacts|https://autodidacts.io/|本地语音模型、AI 小工具|小团队的动手项目记录|
+B|en|个人|ai-research|Token for Token (Jack Morris)|https://blog.jxmo.io/|Embedding 训练、语言模型研究|研究者视角的长文，偏研究分析|
+B|en|个人|ai-research|Alex Wang|https://alexwang.ai/|Transformer 推导、推理目标函数|带完整推导的教学型长文|
+B|en|个人|ai-research|Colin Raffel|https://colinraffel.com/blog/|语言模型研究、算力估算|研究者博客，有原创分析长文|
+B|en|个人|ai-research|Cruxponent (Louis Faury)|https://cruxponent.com/|强化学习、后训练|面向 LLM 后训练的数学与强化学习教程|
+B|en|个人|ai-research|Sander Dieleman|https://benanne.github.io/|扩散语言模型、生成模型|研究者的一手实验长文|
+C|en|个人|ai-research|Dylan Castillo|https://dylancastillo.co/|Embedding 降维、ML 工程|ML 工程师的实测文章|

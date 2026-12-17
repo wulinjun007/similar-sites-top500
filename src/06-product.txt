@@ -1,0 +1,27 @@
+# tier|lang|type|category|name|url|tags|why|note
+# 产品、创业与独立开发（英文）
+S|en|个人|product|Paul Graham|https://paulgraham.com/|创业、写作、思考|Y Combinator 创始人的经典文集|
+S|en|个人|product|Lenny's Newsletter|https://www.lennysnewsletter.com/|产品、增长、AI|订阅量最大的产品通讯，深度访谈与实操并重|
+S|en|个人|product|Derek Sivers|https://sive.rs/|创业、人生|CD Baby 创始人的极短而深刻的笔记|
+S|en|社区|product|Indie Hackers|https://www.indiehackers.com/|独立开发、订阅收入|独立开发者公开收入与经验的社区|
+S|en|个人|product|DHH|https://world.hey.com/dhh|Rails、创业、远程办公|Rails 创始人的工程与经营随笔|
+A|en|个人|product|Sam Altman|https://blog.samaltman.com/|创业、AI、能源|OpenAI CEO 的创业与思考笔记|低频更新
+A|en|个人|product|Gibson Biddle|https://www.gibsonbiddle.com/|产品战略|Netflix 与 Etsy 前产品 VP 的产品战略写作|
+A|en|小团队|product|SVPG|https://www.svpg.com/|产品发现、产品管理|Marty Cagan 团队的产品管理文章|
+A|en|小团队|product|Reforge|https://www.reforge.com/blog|产品、增长、职业|产品与增长从业者的深度博客|
+A|en|个人|product|Andrew Chen|https://andrewchen.co/|增长、消费者产品|a16z 合伙人的增长与产品写作|
+A|en|个人|product|Elad Gil|https://blog.eladgil.com/|创业、AI 投资|创业者与投资人视角的 AI 观察|
+A|en|个人|product|Ken Norton|https://www.kenorton.com/|产品管理|产品经理经典长文的作者|低频更新
+A|en|个人|product|Hunter Walk|https://hunterwalk.com/|风投、产品|风投人关于产品与创业的随笔|
+A|en|个人|product|The Personal MBA|https://personalmba.com/|商业思维|Josh Kaufman 的商业思维手册|
+A|en|个人|product|Tony Dinh|https://www.tonydinh.com/|独立开发、AI|Typing Mind 作者的公开构建记录|
+A|en|个人|product|Marc Lou|https://marclou.com/|独立开发、AI|独立开发者的快速发布与产品实验|
+A|en|个人|product|Pieter Levels|https://levelsio.com/|独立开发、数字游民|公开收入与自动化产品的先驱|
+B|en|个人|product|Rob Walling|https://robwalling.com/|SaaS、创业|面向初创者的 SaaS 创业写作|
+B|en|个人|product|Nathan Barry|https://nathanbarry.com/|创业、受众|ConvertKit 创始人的创业写作|
+B|en|个人|product|Jon Yongfook|https://www.yongfook.com/|独立开发|Bannerbear 创始人的独立开发记录|
+B|en|个人|product|Sahil Lavingia|https://sahillavingia.com/|创业、独立|Gumroad 创始人的创业思考|
+B|en|媒体|product|Starter Story|https://www.starterstory.com/|创业案例|上千个小型创业案例的访谈库|
+# 产品、创业与独立开发（中文）
+A|zh|个人|product|Tw93|https://tw93.fun/|独立开发、效率工具|独立开发者的工具与生活博客|
+B|zh|个人|product|ezindie|https://www.ezindie.com/|独立开发、产品变现、周刊|已出 170 期的独立开发变现周刊，附产品库与实战案例|
